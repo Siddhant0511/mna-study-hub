@@ -1,0 +1,99 @@
+=== SHEET: Sheet 1 DCF Standalone ===
+Row 2: 	Value of YPF Stand-Alone												
+Row 5: 	DCF of YPF Free Cash Flow			[='Sheet 2 Exh 12'!C25 => 6925.354196006707]									
+Row 6: 	less YPF Debt adjusted against cash			[='Sheet 3 Exh 13'!E48+151 => 3964]									
+Row 7: 	YPF Equity			[=E5-E6 => 2961.354196006707]									
+Row 8: 	Number of Shares (case Ex. 4)			353									
+Row 9: 	Stand-alone value per Share			[=E7/E8 => 8.389105371123815]									
+Row 13: 		Value of Repsol, Standalone											
+Row 15: 	DCF of Repsol Free cash flow			[='Sheet 2 Exh 12'!C39 => 21280.658141590236]									
+Row 16: 	Less Repsol debt adjusted against cash			[='Sheet 3 Exh 13'!E50+996 => 7140]									
+Row 17: 	Repsol Equity			[=E15-E16 => 14140.658141590236]									
+Row 18: 	Number of shares			900									
+Row 19: 	Stand-alone value per share of Repsol			[=E17/E18 => 15.711842379544708]									
+=== SHEET: Sheet 2 Exh 12 ===
+Row 2: Exhibit 12								
+Row 3: Repsol-YPF								
+Row 4: DCF Valuation of the Combined Firm								
+Row 6: Assumptions:	YPF	Repsol	Combined					
+Row 7: Terminal Value Growth Rate	0.04	0.02	0.03					
+Row 8: WACC	0.125	0.081	0.1					
+Row 9: Tax Rate	0.34	0.34	0.34					
+Row 10: Goodwill			0					
+Row 11: Return on Assets			0.08					
+Row 12: 		1	2	3	4	5		
+Row 13: YPF Free Cash Flow		1999E	2000E	2001E	2002E	2003E		
+Row 15: EBIT		1295	1492	1774	2046	2291		
+Row 16: Taxes		[=C15*$C$9 => 440.3]	[=D15*$C$9 => 507.28000000000003]	[=E15*$C$9 => 603.1600000000001]	[=F15*$C$9 => 695.6400000000001]	[=G15*$C$9 => 778.94]		
+Row 17: Earnings after tax		[=C15-C16 => 854.7]	[=D15-D16 => 984.72]	[=E15-E16 => 1170.84]	[=F15-F16 => 1350.36]	[=G15-G16 => 1512.06]		
+Row 18: + Depreciation		1160	1185	1230	1250	1310		
+Row 19: - CAPEX		-1460	-1680	-1810	-1940	-1960		
+Row 20: - increase in WC		-64.75	-74.6	-88.7	-102.3	-114.55		
+Row 21: Free Cash Flow		[=SUM(C17:C20) => 489.95000000000005]	[=SUM(D17:D20) => 415.12000000000023]	[=SUM(E17:E20) => 502.14000000000016]	[=SUM(F17:F20) => 558.0599999999997]	[=SUM(G17:G20) => 747.51]		
+Row 22: Terminal Value						9093		
+Row 23: Total Free Cash Flow		[=C21+C22 => 489.95000000000005]	[=D21+D22 => 415.12000000000023]	[=E21+E22 => 502.14000000000016]	[=F21+F22 => 558.0599999999997]	[=G21+G22 => 9840.51]		
+Row 24: PV of FCFF		[=(C23/(1+$B$8)^C$12) => 435.5111111111112]	[=(D23/(1+$B$8)^D$12) => 327.99604938271625]	[=(E23/(1+$B$8)^E$12) => 352.66897119341576]	[=(F23/(1+$B$8)^F$12) => 348.39411065386355]	[=(G23/(1+$B$8)^G$12) => 5460.7839536656]		
+Row 25: Value of YPF		[=SUM(C24:G24) => 6925.354196006707]						
+Row 27: Repsol Free Cash Flow		1999E	2000E	2001E	2002E	2003E		
+Row 29: EBIT		1948	2285	2554	2754	2889		
+Row 30: Taxes		[=C29*$C$9 => 662.32]	[=D29*$C$9 => 776.9000000000001]	[=E29*$C$9 => 868.36]	[=F29*$C$9 => 936.36]	[=G29*$C$9 => 982.2600000000001]		
+Row 31: Earnings after tax		[=C29-C30 => 1285.6799999999998]	[=D29-D30 => 1508.1]	[=E29-E30 => 1685.6399999999999]	[=F29-F30 => 1817.6399999999999]	[=G29-G30 => 1906.7399999999998]		
+Row 32: + Depreciation		1121	1205	1269	1310	1337		
+Row 33: - CAPEX		-2140	-2098	-1653	-1417	-1539		
+Row 34: - increase in WC		-97.4	-114.25	-127.7	-137.7	-144.45		
+Row 35: Free Cash Flow		[=SUM(C31:C34) => 169.27999999999983]	[=SUM(D31:D34) => 500.8499999999999]	[=SUM(E31:E34) => 1173.9399999999998]	[=SUM(F31:F34) => 1572.9399999999998]	[=SUM(G31:G34) => 1560.2899999999997]		
+Row 36: Terminal Value						25917		
+Row 37: Total Free Cash Flow		[=C35+C36 => 169.27999999999983]	[=D35+D36 => 500.8499999999999]	[=E35+E36 => 1173.9399999999998]	[=F35+F36 => 1572.9399999999998]	[=G35+G36 => 27477.29]		
+Row 38: PV of FCFF		[=(C37/(1+$C$8)^C$12) => 156.5957446808509]	[=(D37/(1+$C$8)^D$12) => 428.6040694495195]	[=(E37/(1+$C$8)^E$12) => 929.3275645825204]	[=(F37/(1+$C$8)^F$12) => 1151.885684385805]	[=(G37/(1+$C$8)^G$12) => 18614.24507849154]		
+Row 39: Value of Repsol		[=SUM(C38:G38) => 21280.658141590236]						
+Row 41: Repsol-YPF Synergy Cash Flow Effects		1999E	2000E	2001E	2002E	2003E		
+Row 43: Sales of Assets		0	1000	1000	500	0		
+Row 44: Adjustment to EBIT after sale of assets		0	-53	-106	-132	[=-G43*$E$11*(1-$C$9)+F44 => -132]		
+Row 45: Cost Savings after tax		80	250	350	400	450		
+Row 46: Revenue enhancement after costs and taxes		7	14	14	21	28		
+Row 47: Reductions in capex less lost depreciation tax shields		393	393.2	386.4	379.6	372.8		
+Row 48: Goodwill tax shield		106	106	106	106	106		
+Row 49: 								 
+=== SHEET: Sheet 3 Exh 13 ===
+Row 2: 	Exhibit 13			 							
+Row 3: 	Repsol-YPF										
+Row 4: 	Balance Sheet of the Combined Firm, Pro Forma the Acquisition										
+Row 6: 	Amount to be Financed 		13438		Gearings	Pro-Forma 	Pro-Forma 		Pro-Forma 		
+Row 7: 		0			(Book values)	100% Debt	100% Equity		[=D14 => Mixed financing]		
+Row 8: 	Financing Alternatives		Percentage		Total Debt	[=+G29+G34+G35+G37 => 22838]	[=+H29+H34+H35+H37 => 9400]		[=+J29+J34+J35+J37 => 15400]		
+Row 9: 	Debt	6000	[=C9/D6 => 0.4464950141390088]		Total Equity	[=G44 => 7073]	[=H44 => 20511]		[=J44 => 14511]		
+Row 10: 	Equity	[=D6-C9 => 7438]	[=1-D9 => 0.5535049858609913]		Total Capital	[=G8+G9 => 29911]	[=H8+H9 => 29911]		[=J8+J9 => 29911]		
+Row 11: 					D/E	[=G8/G9 => 3.2288986285875865]	[=H8/H9 => 0.45829067329725515]		[=J8/J9 => 1.0612638687891944]	Exhibit 13	
+Row 12: 	Assumed Price per Share		20.148536414401658		D/C	[=G8/G10 => 0.7635318110394169]	[=H8/H10 => 0.31426565477583496]		[=J8/J10 => 0.5148607535689211]		
+Row 13: 					E/C	[=G9/G10 => 0.23646818896058305]	[=H9/H10 => 0.685734345224165]		[=J9/J10 => 0.48513924643107886]		
+Row 14: 	Option chosen		[=IF(D9=100%,"Debt financing",IF(D9=0%,"Equity financing","Mixed financing")) => Mixed financing]								
+Row 16: 	Balance Sheet Repsol-YPF		Repsol	YPF	Adjustments	Pro-Forma 	Pro-Forma 		Pro-Forma 		
+Row 17: 						100% Debt	100% Equity		[=D14 => Mixed financing]		
+Row 18: 	Assets										
+Row 19: 	Cash		148	70		[=D19+E19 => 218]	[=D19+E19 => 218]		[=D19+E19 => 218]		
+Row 20: 	Accounts Receivable		3462	[=423+754 => 1177]		[=D20+E20 => 4639]	[=D20+E20 => 4639]		[=D20+E20 => 4639]		
+Row 21: 	Inventory		[=1242+1095 => 2337]	[=262+46 => 308]		[=D21+E21 => 2645]	[=D21+E21 => 2645]		[=D21+E21 => 2645]		
+Row 22: 	Total Current Assets		[=D19+D20+D21 => 5947]	[=E19+E20+E21 => 1555]		[=SUM(G19:G21) => 7502]	[=SUM(H19:H21) => 7502]		[=SUM(J19:J21) => 7502]		
+Row 23: 	Goodwill / Asset Revaluation*				[=C57 => 0]	[=F23 => 0]	[=F23 => 0]		[=F23 => 0]		
+Row 24: 	Total Non-current Assets		14940	11591		[=D24+E24 => 26531]	[=D24+E24 => 26531]		[=D24+E24 => 26531]		
+Row 25: 	Total Assets		[=D22+D24 => 20887]	[=E22+E24 => 13146]		[=SUM(G22:G24) => 34033]	[=SUM(H22:H24) => 34033]		[=SUM(J22:J24) => 34033]		
+Row 27: 	Liabilities										
+Row 28: 	Accounts Payable		1146	788		[=D28+E28 => 1934]	[=D28+E28 => 1934]		[=D28+E28 => 1934]		
+Row 29: 	Loans		2798	1252		[=D29+E29 => 4050]	[=D29+E29 => 4050]		[=D29+E29 => 4050]		
+Row 30: 	Other		1046	241		[=D30+E30 => 1287]	[=D30+E30 => 1287]		[=D30+E30 => 1287]		
+Row 31: 	Taxes Payable		1801	141		[=D31+E31 => 1942]	[=D31+E31 => 1942]		[=D31+E31 => 1942]		
+Row 32: 	Total Current Liabilities		[=SUM(D28:D31) => 6791]	[=SUM(E28:E31) => 2422]		[=SUM(G28:G31) => 9213]	[=SUM(H28:H31) => 9213]		[=SUM(J28:J31) => 9213]		
+Row 34: 	Long Term Notes and Accounts Payable		56	53		[=D34+E34 => 109]	[=D34+E34 => 109]		[=D34+E34 => 109]		
+Row 35: 	Loans		2663	2578		[=D35+E35 => 5241]	[=D35+E35 => 5241]		[=D35+E35 => 5241]		
+Row 36: 	Other		2533	733		[=D36+E36 => 3266]	[=D36+E36 => 3266]		[=D36+E36 => 3266]		
+Row 37: 	New Debt from Acquisition				[=C9 => 6000]	13438	0		[=F37 => 6000]		
+Row 38: 	Total Non-Current Liabilities		[=SUM(D34:D37) => 5252]	[=SUM(E34:E37) => 3364]		[=SUM(G34:G37) => 22054]	[=SUM(H34:H37) => 8616]		[=J37+$D$38+$E$38 => 14616]		
+Row 39: 	Total Liabilities		[=D32+D38 => 12043]	[=E32+E38 => 5786]		[=G38+G32 => 31267]	[=H38+H32 => 17829]		[=J38+J32 => 23829]		
+Row 40: 	Minority Interest		996	151		[=D40+E40 => 1147]	[=D40+E40 => 1147]		[=D40+E40 => 1147]		
+Row 41: 	Preferred Shares		775			[=D41 => 775]	[=D41 => 775]		[=D41 => 775]		
+Row 42: 	New Shares Issued				[=C10/D12 => 369.15832728592176]	0	13438		[=F42 => 369.15832728592176]		
+Row 43: 	New Shares Premium Account				[=C10-F42 => 7068.841672714078]		0		[=F43 => 7068.841672714078]		
+Row 44: 	Shareholders' equity		7073	7209		[=$D$44+G42+G43 => 7073]	[=$D$44+H42+H43 => 20511]		[=$D$44+J42+J43 => 14511]		
+Row 45: 	Total Liabilities&Shareholders' equity		[=SUM(D39:D44) => 20887]	[=E39+E40+E44 => 13146]		[=G39+G40+G41+G44 => 40262]	[=H39+H40+H41+H44 => 40262]		[=J39+J40+J41+J44 => 40262]		
+Row 48: 	YPF Debt - Cash			[=E29+E34+E35-E19 => 3813]							
+Row 50: 	Repsol Debt + Pref share  - Cash			[=D29+D34+D35-D19+D41 => 6144]							

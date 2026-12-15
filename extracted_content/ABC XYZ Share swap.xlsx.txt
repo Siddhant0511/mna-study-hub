@@ -1,0 +1,20 @@
+=== SHEET: Share swap ===
+Row 1: ABC - XYZ Share swap 								
+Row 2: 		In Million						
+Row 3: Particulars	ABC – Acquirer	XYZ – Target						
+Row 4: Revenue	1282	643						
+Row 5: EBITDA	[=B4*0.25 => 320.5]	[=C4*0.3 => 192.9]						
+Row 6: Depreciation	50	25						
+Row 8: CAPEX	100	70						
+Row 9: W Cap	80	40						
+Row 10: Tax rate	0.25	0.25						
+Row 11: Debt	300	100						
+Row 12: Cash	50	20						
+Row 13: Shares outstanding	100	50						
+Row 16: 	ABC	XYZ						
+Row 17: Rf	0.04	0.04						
+Row 18: Beta	0.9	1.1						
+Row 19: Rm-Rf	0.05	0.05						
+Row 20: Kd	0.0766	0.0825						
+Row 21: Debt	0.6	0.4						
+Row 22: Equity	[=1-B21 => 0.4]	[=1-C21 => 0.6]						

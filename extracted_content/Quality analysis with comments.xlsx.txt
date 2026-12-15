@@ -1,0 +1,92 @@
+=== SHEET: Comments ===
+Row 1: Quality Paints Inc. 							CAGR												
+Row 2: 	2015	2016	2017	2018	2019		5 YEAR			2015	2016	2017	2018	2019					
+Row 3: Revenue	1281	1464	1708	1978	2303		[=((F3/B3)^(0.25)-1)*100 => 15.794038807676758]		Profitability Analysis										
+Row 4: Yearly		[=C3/B3-1 => 0.1428571428571428]	[=D3/C3-1 => 0.16666666666666674]	[=E3/D3-1 => 0.1580796252927401]	[=F3/E3-1 => 0.16430738119312438]				GP Margin	[=(B3-B5)/(B3)*100 => 42.31069476971116]	[=(C3-C5)/(C3)*100 => 41.59836065573771]	[=(D3-D5)/(D3)*100 => 41.10070257611241]	[=(E3-E5)/(E3)*100 => 38.77654196157735]	[=(F3-F5)/(F3)*100 => 37.64654798089448]	Declining gross margins for last 2 years bcos of higher input costs				
+Row 5: COGS	739	855	1006	1211	1436		[=((F5/B5)^(0.25)-1)*100 => 18.066720560860716]		EBIT Margin	[=(B10/B3)*100 => 12.88056206088993]	[=(C10/C3)*100 => 14.685792349726775]	[=(D10/D3)*100 => 15.105386416861826]	[=(E10/E3)*100 => 15.267947421638016]	[=(F10/F3)*100 => 16.369952236213635]	Increasing operating margin				
+Row 6: Yearly		[=C5/B5-1 => 0.15696887686062255]	[=D5/C5-1 => 0.17660818713450288]	[=E5/D5-1 => 0.20377733598409553]	[=F5/E5-1 => 0.18579686209744017]				Net Profit Margin	[=(B19/B3)*100 => 7.884465261514443]	[=(C19/C3)*100 => 9.221311475409836]	[=(D19/D3)*100 => 8.313817330210773]	[=(E19/E3)*100 => 8.240647118301315]	[=(F19/F3)*100 => 9.075119409465913]	Moderate increase in net profit margin				
+Row 7: SG&A	246	250	256	265	285		[=((F7/B7)^(0.25)-1)*100 => 3.7474517197862545]		ROCE	[=(B10*(1-B18))/B33*100 => 12.451899727276125]	[=(C10*(1-C18))/C33*100 => 14.702902588521352]	[=(D10*(1-D18))/D33*100 => 12.75626740947075]	[=(E10*(1-E18))/E33*100 => 13.745633459082264]	[=(F10*(1-F18))/F33*100 => 15.636137768993244]	Growing return on capital employed				
+Row 8: Yearly		[=C7/B7-1 => 0.016260162601626105]	[=D7/C7-1 => 0.02400000000000002]	[=E7/D7-1 => 0.03515625]	[=F7/E7-1 => 0.07547169811320753]				ROE	[=(B19/B30)*100 => 13.96957123098202]	[=C19/C30*100 => 17.002518891687657]	[=D19/D30*100 => 16.397228637413395]	[=E19/E30*100 => 17.212249208025344]	[=F19/F30*100 => 20.115495668912416]	Healthy and constant growth in ROE				
+Row 9: Depreciation	131	144	188	200	205		[=((F9/B9)^(0.25)-1)*100 => 11.846047518593195]												
+Row 10: Profit before interest and tax	[=B3-B5-B7-B9 => 165]	[=C3-C5-C7-C9 => 215]	[=D3-D5-D7-D9 => 258]	[=E3-E5-E7-E9 => 302]	[=F3-F5-F7-F9 => 377]		[=((F10/B10)^(0.25)-1)*100 => 22.94598522093252]												
+Row 11: Yearly		[=C10/B10-1 => 0.303030303030303]	[=D10/C10-1 => 0.19999999999999996]	[=E10/D10-1 => 0.1705426356589148]	[=F10/E10-1 => 0.2483443708609272]					By and large, margins are growing to the amount of investment in core assets									
+Row 12: PBIT MARGIN	[=B10/B3 => 0.1288056206088993]	[=C10/C3 => 0.14685792349726776]	[=D10/D3 => 0.15105386416861827]	[=E10/E3 => 0.15267947421638017]	[=F10/F3 => 0.16369952236213633]					A slight improvement in input cost management can lead even better margins									
+Row 13: Interest	20	25	58	69	83		[=((F13/B13)^(0.25)-1)*100 => 42.72893465399146]												
+Row 14: Yearly		[=C13/B13-1 => 0.25]	[=D13/C13-1 => 1.3199999999999998]	[=E13/D13-1 => 0.18965517241379315]	[=F13/E13-1 => 0.2028985507246377]				Financial Risk Analysis										
+Row 15: Interest coverage ratio	[=B10/B13 => 8.25]	[=C10/C13 => 8.6]	[=D10/D13 => 4.448275862068965]	[=E10/E13 => 4.3768115942028984]	[=F10/F13 => 4.542168674698795]				Leverage ratios										
+Row 16: Profit before tax	[=B10-B13 => 145]	[=C10-C13 => 190]	[=D10-D13 => 200]	[=E10-E13 => 233]	[=F10-F13 => 294]		[=((F16/B16)^(0.25)-1)*100 => 19.32867876599078]		D/E	[=B31/B30 => 0.2766251728907331]	[=C31/C30 => 0.30856423173803527]	[=D31/D30 => 0.6581986143187067]	[=E31/E30 => 0.6230200633579726]	[=F31/F30 => 0.6496631376323387]					
+Row 17: Tax	44	55	58	70	85		[=((F17/B17)^(0.25)-1)*100 => 17.893961798576562]		Interest coverage	[=B10/B13 => 8.25]	[=C10/C13 => 8.6]	[=D10/D13 => 4.448275862068965]	[=E10/E13 => 4.3768115942028984]	[=F10/F13 => 4.542168674698795]					
+Row 18: Tax rate	[=B17/B16 => 0.30344827586206896]	[=C17/C16 => 0.2894736842105263]	[=D17/D16 => 0.29]	[=E17/E16 => 0.30042918454935624]	[=F17/F16 => 0.2891156462585034]														
+Row 19:  Profit after tax	[=B16-B17 => 101]	[=C16-C17 => 135]	[=D16-D17 => 142]	[=E16-E17 => 163]	[=F16-F17 => 209]		[=((F19/B19)^(0.25)-1)*100 => 19.937841342737926]			There is a flaw in financing strategy. If the money is not deployed in core business,									
+Row 20: Yearly		[=C19/B19-1 => 0.3366336633663367]	[=D19/C19-1 => 0.051851851851851816]	[=E19/D19-1 => 0.147887323943662]	[=F19/E19-1 => 0.28220858895705514]					what is the necessity of higher loan growth. This also leads to interest burden. 									
+Row 21: PAT MARGIN	[=B19/B3 => 0.07884465261514442]	[=C19/C3 => 0.09221311475409837]	[=D19/D3 => 0.08313817330210772]	[=E19/E3 => 0.08240647118301314]	[=F19/F3 => 0.09075119409465914]														
+Row 22: Dividends	37	64	70	82	117		[=((F22/B22)^(0.25)-1)*100 => 33.35092557202059]												
+Row 23: Yearly		[=C22/B22-1 => 0.7297297297297298]	[=D22/C22-1 => 0.09375]	[=E22/D22-1 => 0.17142857142857149]	[=F22/E22-1 => 0.42682926829268286]				Liquidity analysis										
+Row 24: Dividend Payout	[=(B22/B19)*100 => 36.633663366336634]	[=(C22/C19)*100 => 47.40740740740741]	[=(D22/D19)*100 => 49.29577464788733]	[=(E22/E19)*100 => 50.306748466257666]	[=(F22/F19)*100 => 55.980861244019145]					Since the break up of Accounts receivable, payable and inventory is not available									
+Row 25: Retained earnings	[=B19-B22 => 64]	71	72	81	92		[=((F25/B25)^(0.25)-1)*100 => 9.496935154742104]			in the case, one will not be able to do a current ratio, quick ratio analysis etc. 									
+Row 26: 										At the same time, it is understandable that the firm is generating good profits to 									
+Row 27: 										the amount of investments deployed in the core business. Reasonable growth in 									
+Row 28: Equity capital 	320	320	320	320	320		[=((F28/B28)^(0.25)-1)*100 => 0]			Retained earnings (even after paying substantial dividend) is a reflection of enough									
+Row 29: Reserves and surplus	403	[=B29+C25 => 474]	[=C29+D25 => 546]	[=D29+E25 => 627]	[=E29+F25 => 719]		[=((F29/B29)^(0.25)-1)*100 => 15.57288673707873]			liquidity with the company. 									
+Row 30: Equity capital/Networth	[=B28+B29 => 723]	[=C28+C29 => 794]	[=D28+D29 => 866]	[=E28+E29 => 947]	[=F28+F29 => 1039]		[=((F30/B30)^(0.25)-1)*100 => 9.488703354601657]												
+Row 31: Loan funds	200	245	570	590	675		[=((F31/B31)^(0.25)-1)*100 => 35.540300541476725]												
+Row 32: Yearly		[=C31/B31-1 => 0.2250000000000001]	[=D31/C31-1 => 1.3265306122448979]	[=E31/D31-1 => 0.03508771929824572]	[=F31/E31-1 => 0.14406779661016955]				Efficiency analysis										
+Row 33: Capital employed	[=B30+B31 => 923]	[=C30+C31 => 1039]	[=D30+D31 => 1436]	[=E30+E31 => 1537]	[=F30+F31 => 1714]		[=((F33/B33)^(0.25)-1)*100 => 16.735320264593835]		Total asset turnover	[=B3/B45 => 1.3878656554712894]	[=C3/C45 => 1.4090471607314725]	[=D3/D45 => 1.1894150417827298]	[=E3/E45 => 1.2869225764476253]	[=F3/F45 => 1.3436406067677946]	Slight improvement				
+Row 34: D/E	[=(B31)/(B28+B29) => 0.2766251728907331]	[=(C31)/(C28+C29) => 0.30856423173803527]	[=(D31)/(D28+D29) => 0.6581986143187067]	[=(E31)/(E28+E29) => 0.6230200633579726]	[=(F31)/(F28+F29) => 0.6496631376323387]				Fixed asset turnover	[=B3/B36 => 1.7596153846153846]	[=C3/C36 => 1.8322903629536922]	[=D3/D36 => 1.6360153256704981]	[=E3/E36 => 1.798181818181818]	[=F3/F36 => 2.063620071684588]	Good growth, but lesser deployment				
+Row 35: Loan/Total Capital	[=B31/B33 => 0.21668472372697725]	[=C31/C33 => 0.2358036573628489]	[=D31/D33 => 0.3969359331476323]	[=E31/E33 => 0.38386467143786596]	[=F31/F33 => 0.3938156359393232]														
+Row 36: Net fixed assets	728	799	1044	1100	1116					The utilisation of funds on the existing assets are good. But the company									
+Row 37: Yearly		[=C36/B36-1 => 0.09752747252747263]	[=D36/C36-1 => 0.30663329161451824]	[=E36/D36-1 => 0.05363984674329503]	[=F36/E36-1 => 0.014545454545454639]		[=((F36/B36)^(0.25)-1)*100 => 11.271310713199355]			is loosing the opporunity by not investing enough in the fixed assets, when									
+Row 38: Net Fixed Assets/Tot Assets	[=B36/B45 => 0.7887323943661971]	[=C36/C45 => 0.7690086621751684]	[=D36/D45 => 0.7270194986072424]	[=E36/E45 => 0.715679895901106]	[=F36/F45 => 0.6511085180863477]					there is a good growth potential in the paint industry									
+Row 39: Investments	100	105	222	245	370		[=((F39/B39)^(0.25)-1)*100 => 38.6916870676514]												
+Row 40: Yearly		[=C39/B39-1 => 0.050000000000000044]	[=D39/C39-1 => 1.1142857142857143]	[=E39/D39-1 => 0.10360360360360366]	[=F39/E39-1 => 0.510204081632653]														
+Row 41: Investments/TA	[=B39/B45 => 0.10834236186348863]	[=C39/C45 => 0.10105871029836382]	[=D39/D45 => 0.15459610027855153]	[=E39/E45 => 0.1594014313597918]	[=F39/F45 => 0.21586931155192532]				Common size analysis of										
+Row 42: Net current assets	95	135	170	192	228		[=((F42/B42)^(0.25)-1)*100 => 24.46659545769567]		important items										
+Row 43: Yearly		[=C42/B42-1 => 0.42105263157894735]	[=D42/C42-1 => 0.2592592592592593]	[=E42/D42-1 => 0.12941176470588234]	[=F42/E42-1 => 0.1875]				Net Fixed Assets/Tot Assets	[=B36/B45 => 0.7887323943661971]	[=C36/C45 => 0.7690086621751684]	[=D36/D45 => 0.7270194986072424]	[=E36/E45 => 0.715679895901106]	[=F36/F45 => 0.6511085180863477]	Declining, not good				
+Row 44: Net CA/TA	[=B42/B45 => 0.10292524377031419]	[=C42/C45 => 0.12993262752646775]	[=D42/D45 => 0.11838440111420613]	[=E42/E45 => 0.12491867273910215]	[=F42/F45 => 0.13302217036172695]				Net current assets/Tot Assets	[=B42/B45 => 0.10292524377031419]	[=C42/C45 => 0.12993262752646775]	[=D42/D45 => 0.11838440111420613]	[=E42/E45 => 0.12491867273910215]	[=F42/F45 => 0.13302217036172695]	Increasing, not good				
+Row 45: Total assets	[=B36+B39+B42 => 923]	[=C36+C39+C42 => 1039]	[=D36+D39+D42 => 1436]	[=E36+E39+E42 => 1537]	[=F36+F39+F42 => 1714]		[=((F45/B45)^(0.25)-1)*100 => 16.735320264593835]		Loan/Total Assets	[=B31/B45 => 0.21668472372697725]	[=C31/C45 => 0.2358036573628489]	[=D31/D45 => 0.3969359331476323]	[=E31/E45 => 0.38386467143786596]	[=F31/F45 => 0.3938156359393232]	Major increase, not good in this situation				
+Row 46: Market price per share (year-end)	52	80	72	61	50		[=((F46/B46)^(0.25)-1)*100 => -0.9757264257434617]		COGS/Revenue	[=B5/B3 => 0.5768930523028883]	[=C5/C3 => 0.5840163934426229]	[=D5/D3 => 0.5889929742388759]	[=E5/E3 => 0.6122345803842265]	[=F5/F3 => 0.6235345201910552]	Moderate increase				
+Row 47: 	[=B33-B45 => 0]	[=C33-C45 => 0]	[=D33-D45 => 0]	[=E33-E45 => 0]	[=F33-F45 => 0]				SG&A/Sales	[=B7/B3 => 0.1920374707259953]	[=C7/C3 => 0.17076502732240437]	[=D7/D3 => 0.14988290398126464]	[=E7/E3 => 0.1339737108190091]	[=F7/F3 => 0.12375162831089882]	Declining, good				
+Row 52: 																			[=949+207 => 1156]
+Row 53: Summary																			
+Row 55: Investment Policy 																			
+Row 56: Alpha should have deployed the  capital in core assets for growth.  																			
+Row 57: In this case, the new management, for whatever reason is deploying the profits into liquid investments																			
+Row 58: Assuming that market is right in pricing the stock lower, it is a fair assumption that the above investments are not in core business																			
+Row 60: Financing Policy																			
+Row 61: Loan growth for a high growth industry is justified, as long as it is invested into productive assets. In this scenario, loan growth 																			
+Row 62: leads to higher interest burden, as the firm's potential profit is higher compared to the actual profit																			
+Row 64: Payout																			
+Row 65: An efficient company, pays out more dividend or does a buy back when the opportunity to invest in the core business is less. 																			
+Row 66: In this scenario, with a high potential growth for the industry, the firm's higher payout ratio is not a value creating policy																			
+Row 69: A good corporate finance strategy  is investing in high NPV projects with low cost of capital																			
+Row 70: Consistency in the above, leads to higher valuation and stock price. 																			
+Row 71: In the case of Alpha, both business strategy (investment decision) and financial strategy (financing policy) is not in line																			
+Row 72: with the underlying fundamentals. Even though the firm is currently making profit, the above policy could lead to 																			
+Row 73: it facing challenges in delivering consistent profit, because of competition etc. 																			
+Row 75: The industry and the firm has high growth potential. 																			
+Row 76: Market recognises the above flaw in Business strategy and Financial strategy and penalise the firm through stock price. Prudent equity 																			
+Row 77: Investors move to those firms with high potential growth. 																			
+Row 80: Continuation of the above business strategy could result in Quality being a possible target of acquisition. As the industry has substantial growth 																			
+Row 81: potential, the players are looking for multiple model expansion - both organic as well as inorganic. This might become a way to grow inorganically at an 																			
+Row 82: attractive price/valuation. Fundamentally a good company, with bad management of assets. 																			
+=== SHEET: ROE 5 factor ===
+Row 5: 						2015	2016	2017	2018	2019						
+Row 7: 					ROE 5 FACTOR											
+Row 8: 					Assets/Networth	[=(Comments!B45/Comments!B30) => 1.276625172890733]	[=(Comments!C45/Comments!C30) => 1.3085642317380353]	[=(Comments!D45/Comments!D30) => 1.6581986143187066]	[=(Comments!E45/Comments!E30) => 1.6230200633579726]	[=(Comments!F45/Comments!F30) => 1.6496631376323387]		Equity Multiplier				
+Row 9: 					Sales/Assets	[=Comments!B3/Comments!B45 => 1.3878656554712894]	[=Comments!C3/Comments!C45 => 1.4090471607314725]	[=Comments!D3/Comments!D45 => 1.1894150417827298]	[=Comments!E3/Comments!E45 => 1.2869225764476253]	[=Comments!F3/Comments!F45 => 1.3436406067677946]		Asset Turnover				
+Row 10: 					PBIT/Sales	[=Comments!B10/Comments!B3 => 0.1288056206088993]	[=Comments!C10/Comments!C3 => 0.14685792349726776]	[=Comments!D10/Comments!D3 => 0.15105386416861827]	[=Comments!E10/Comments!E3 => 0.15267947421638017]	[=Comments!F10/Comments!F3 => 0.16369952236213633]		Operating Profit Margin				
+Row 11: 					PBT/PBIT	[=Comments!B16/Comments!B10 => 0.8787878787878788]	[=Comments!C16/Comments!C10 => 0.8837209302325582]	[=Comments!D16/Comments!D10 => 0.7751937984496124]	[=Comments!E16/Comments!E10 => 0.7715231788079471]	[=Comments!F16/Comments!F10 => 0.7798408488063661]		Interest Burden				
+Row 12: 					PAT/PBT	[=Comments!B19/Comments!B16 => 0.696551724137931]	[=Comments!C19/Comments!C16 => 0.7105263157894737]	[=Comments!D19/Comments!D16 => 0.71]	[=Comments!E19/Comments!E16 => 0.6995708154506438]	[=Comments!F19/Comments!F16 => 0.7108843537414966]		Tax Efficiency				
+Row 14: 					ROE	[=G8*G9*G10*G11*G12 => 0.13969571230982017]	[=H8*H9*H10*H11*H12 => 0.17002518891687657]	[=I8*I9*I10*I11*I12 => 0.16397228637413394]	[=J8*J9*J10*J11*J12 => 0.17212249208025346]	[=K8*K9*K10*K11*K12 => 0.20115495668912417]						
+Row 15: 					ROE DIRECT FORMULA	[=Comments!B19/Comments!B30 => 0.1396957123098202]	[=Comments!C19/Comments!C30 => 0.17002518891687657]	[=Comments!D19/Comments!D30 => 0.16397228637413394]	[=Comments!E19/Comments!E30 => 0.17212249208025343]	[=Comments!F19/Comments!F30 => 0.20115495668912417]						
+Row 17: 				Eq Multiplier	In the above scenario, Quality is utilising its equity capital to more assets. 											
+Row 18: 					At the same time, this formula only considers the total assets and not fixed assets. 											
+Row 19: 					Hence the investment in financial assets is not getting reflected. 											
+Row 20: 					Investment in financial assets can be realised, while computing the CAGR of FA vs CAGR of Investments. 											
+Row 22: 				Asset turnover	There is a slight increase in Asset turnover ratio. 											
+Row 23: 					It could have been even higher, provided more investments into core business, lost opportunity											
+Row 25: 				Op margin	Slight Improvement in operating margin											
+Row 26: 					even though COGS is increasing , because of SG&A management											
+Row 28: 				Interest burden	Higher interest burden because of more loan. It creates even more negative effect, because of the loan not 											
+Row 29: 					being fully utilised in investing in the fixed assets											
+Row 31: 				Tax management	Stable											

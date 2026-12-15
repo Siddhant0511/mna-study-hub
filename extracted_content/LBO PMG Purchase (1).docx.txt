@@ -1,0 +1,33 @@
+ACQUISITION BY A PE - LBO VALUATION AND RETURN
+
+The principals of the PE firm HNI Partners are considering the acquisition of PGM (a company which was floated by an electronics firm that manufactures printed circuit boards.
+
+The parent company decided that the business is no longer critical to the firm’s future success and seeks to sell to the highest bidder. HNI partners along with debt providers were planning to invest in the company for a restructuring and sell at a later stage. HNI partners, post-acquisition entered a long-term contract with some of the leading customers with price adjustment clause, to benefit the regular cash flow, which was one of the challenges for PGM. (Customer retention rate). Acquisition data indicate that PGM has a current EBITDA of $100 million. The acquisition is expected to require a purchase price equal to five times the current level of EBITDA or $500 million, which covers all the outstanding debt of the current entity.  In addition to the equity investment from HNI Partners, the acquisition is financed with 75% debt that has an interest rate of 14%. The debt has covenants that require that all excess cash be used to retrieve principal, which means that the equity investors will not receive anything until Year 5, when the firm is sold.
+
+HNI Partners projects that it can grow EBITDA at a rate of 10% per year for five years and then sell the firm, hopefully for six times EBITDA. When HNI sells the firm, the firm’s outstanding debt will be repaid and the remaining funds distributed to the equity investors. The platform and the exit multiples are assessed based on the prevailing comparable companies in the similar industry and geography.
+
+PGM
+
+Earnings Estimates
+
+Current year EBITDA 	$100 M	Growth rate in EBITDA	10%
+
+Planned holding period	5 years		corporate tax rate		35%
+
+Depreciation Expense		$40 M increases by $5 million every year.
+
+LBO Capital Structure
+
+Debt to Value			75%		Interest Cost				14%
+
+Annual Capex			$50.00	M
+
+Annual increase in depreciation $5 M
+
+Acquisition & Sale EBITDA Multiples
+
+Purchase Multiple-					5
+
+Company  (Harvest) Multiple			6
+
+The transaction requires an investment of $500 million and if all works as planned, it will produce an EBITDA of $161.05 million in five years. Under this scenario, HNI Partners will sell PGM for the projected six times EBITDA.

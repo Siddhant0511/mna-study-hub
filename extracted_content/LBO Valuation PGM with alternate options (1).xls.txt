@@ -1,0 +1,58 @@
+=== SHEET: Levered === (rows: 59, cols: 7)
+Row 1: Estimated Equity Returns from the Acquisition of PGM ($ Millions)						
+Row 2: LBO Method (LEVERED)						
+Row 3: Panel a. 						
+Row 5: Projected Net Income and Equity Free Cash Flow						
+Row 7: 	Year 0	1.0	2.0	3.0	4.0	5.0
+Row 8: EBITDA	100.0	110.00000000000001	121.00000000000003	133.10000000000005	146.41000000000008	161.0510000000001
+Row 9: Less:Depreciation	40.0	45.0	50.0	55.0	60.0	65.0
+Row 10: EBIT		65.00000000000001	71.00000000000003	78.10000000000005	86.41000000000008	96.0510000000001
+Row 11: Interest		52.50000000000001	52.06250000000001	50.3391875	47.11295356249999	42.136922336687476
+Row 12: EBT		12.500000000000007	18.93750000000002	27.76081250000005	39.29704643750009	53.914077663312625
+Row 13: Taxes @ 35%		4.375000000000002	6.628125000000007	9.716284375000017	13.753966253125032	18.86992718215942
+Row 14: Net Income		8.125000000000005	12.309375000000014	18.044528125000035	25.54308018437506	35.04415048115321
+Row 15: Calculation of EFCF						
+Row 16: Add Depreciation		45.0	50.0	55.0	60.0	65.0
+Row 17: Less: Capex		50.0	50.0	50.0	50.0	50.0
+Row 18: Less: Principal Payments		3.125000000000007	12.309375000000017	23.044528125000028	35.54308018437506	50.04415048115321
+Row 19: EFCF		0.0	0.0	0.0	0.0	0.0
+Row 22: Outstanding Loan	375.0	371.875	359.56562499999995	336.5210968749999	300.9780166906248	250.9338662094716
+Row 27: Panel b. 						
+Row 29: Valuing the Platform Company LBO in Year 5 and IRR on the Investment						
+Row 32: 	Year 0	Year 5				
+Row 33: Debt	375.0	250.93				
+Row 34: Equity	125.0	715.3760000000007		Six Times EBITDA		966.3060000000006
+Row 35: Firm	500.0	966.3060000000006				
+Row 37: 					0.0	-125.0
+Row 38: EBITDA GROWTH IS POSITIVE AND SUSTAINABLE					1.0	0.0
+Row 39: Existing debt of the target company is low and potential debt is high					2.0	0.0
+Row 40: High taxation environment					3.0	0.0
+Row 41: Lenders does not put Investment restriction as the covenant 					4.0	0.0
+Row 42: 					5.0	715.0
+Row 43: 						0.4173568460488002
+Row 46: Levered transaction created higher return for the equity investor. 						
+Row 47: This does not mean all the LBOs are value creating and successful						
+Row 51: Firms in mature sector or growing sector with less volatility in sales, with a potential to reduce the 						
+Row 52: operating costs, thereby increasing the EBITDA margin, which could increase the EBITDA						
+Row 53: reflects higher valuation. Also, if the transaction is in a relatively high taxation country, debt can 						
+Row 54: create value upto certain level. 						
+Row 58: Some of the reasons for LBO crisis is because of the higher leverage in the balance sheet for						
+Row 59: challenging sectors. 						
+=== SHEET: Unlevered === (rows: 22, cols: 7)
+Row 1: Estimated Equity Returns from the Acquisition of PGM ($ Millions)						
+Row 2: UNLEVERED						
+Row 3: Panel a. 						
+Row 5: Projected Net Income and Equity Free Cash Flow						
+Row 7: 	Year 0	1.0	2.0	3.0	4.0	5.0
+Row 8: EBITDA		110.0	121.0	133.1	146.41	161.05
+Row 9: Less:Depreciation		45.0	50.0	55.0	60.0	65.0
+Row 10: EBIT		65.0	71.0	78.1	86.41	96.05000000000001
+Row 11: EBT		65.0	71.0	78.1	86.41	96.05000000000001
+Row 12: Taxes @ 35%		22.75	24.849999999999998	27.334999999999997	30.243499999999997	33.6175
+Row 13: Net Income		42.25	46.150000000000006	50.765	56.1665	62.43250000000001
+Row 14: Calculation of EFCF						
+Row 15: Add Depreciation		45.0	50.0	55.0	60.0	65.0
+Row 16: Less: Capex		50.0	50.0	50.0	50.0	50.0
+Row 18: EFCF	-500.0	37.25	46.150000000000006	55.765	66.1665	1043.7325
+Row 20: IRR	0.2245777586752553					
+Row 22: In this case, unlevered transaction resulted in lower return for the equity investor.						

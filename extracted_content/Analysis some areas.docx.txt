@@ -1,0 +1,35 @@
+Some of the areas of business and financial risk (This is not exhaustive).
+
+Standard deviation of sales and EBIT growth over 2-4 years
+
+DOL - % change in EBIT ÷ % change in sales
+
+Cost structure -fixed versus variable costs
+
+Unlevered beta
+
+Degree of Financial Leverage (DFL) = EBIT ÷ (EBIT − Interest)
+
+Degree of Combined Leverage (DCL) = DOL × DFL
+
+Debt/Equity, Net Debt/EBITDA, Interest coverage (EBIT ÷ Interest)
+
+Current ratio, quick ratio, cash ratio
+
+Credit rating and the spread on existing debt
+
+Levered beta
+
+5-factor DuPont (ROE decomposition)
+
+WACC
+
+ROIC versus WACC.
+
+Profitability, growth and cash flow
+
+ROIC, ROCE, EBITDA margin, and revenue and EPS CAGR
+
+
+TABLE:
+ROE = (PAT/PBT) × (PBT/EBIT) × (EBIT/Sales) × (Sales/Assets) × (Assets/Equity) |  | 

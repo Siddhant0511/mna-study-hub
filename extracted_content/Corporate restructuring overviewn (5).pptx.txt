@@ -1,0 +1,134 @@
+--- SLIDE 1 ---
+CORPORATE RESTRUCTURING
+
+--- SLIDE 2 ---
+CORPORATE RESTRUCTURING
+Corporate restructuring refers to a broad array of activities that expand or contract a firm’s operations or substantially modify its financial structure or bring about a significant change in its organizational structure and internal functioning.  Inter alia, it includes activities such as mergers, purchases of business units, takeovers, demergers, leveraged buyouts, organisational restructuring, and performance improvement initiatives.  We will refer to these activities collectively as mergers, acquisitions, and restructuring (a widely used, though not a very accurate, term) or just corporate restructuring.  Sacrificing some rigour, these activities may be classified as shown next.
+
+--- SLIDE 3 ---
+TYPES OF CORPORATE RESTRUCTURING ACTIVITIES
+Corporate Restructuring
+Divestitures
+Sell offs
+Demergers
+Equity carve
+outs
+Mergers
+Acquisition
+Purchase of a unit
+or plant
+Takeovers
+Other forms of  Restructuring
+Going private
+Leveraged
+buyouts
+Privatisation
+
+--- SLIDE 4 ---
+Examples – Recent
+Merger
+Exxon Mobil – Pioneer Natural Resources (2023)
+HDFC Bank - HDFC
+LBO
+Twitter (X) – Elon Musk (2022)
+Demerger
+GE (2021–2024) – Aerospace, Energy, Healthcare
+Reliance – Jio Financial services (Spin off)
+Vedanta’s recent split up into multiple businesses
+Split up –
+Toshiba proposed split up (23-24) – Infrasture, Electronics, Energy
+Purchase of a unit or a plant –
+Tata Steel buys Bhushan Steel plant (2018–2020 consequences)
+
+--- SLIDE 5 ---
+REASONS FOR MERGERS
+Strategic benefit
+Competitive Advantage
+Special timing advantages – Leapfrog Several Stages in the process of expansion
+In a ‘saturated’ market merger makes more sense compared to creating additional capacity.
+Economies of scale
+Production Capacities, Distribution Networks, Engineering
+Services, R&D facilities
+
+--- SLIDE 6 ---
+REASONS FOR MERGERS
+Economies of scope
+Use a specific set of skills  that it possesses to widen the scope of activities.
+Economies of vertical integration
+Complementary resources
+Tax shields
+Utilisation of surplus funds
+Managerial effectiveness
+
+--- SLIDE 7 ---
+VALUATION
+Market price per share
+In an efficient market, prices reflect earnings, growth, and risk
+But the market may not be always a true reflection of the underlying fundamentals.
+
+--- SLIDE 8 ---
+VALUATION
+Book value per share
+Proponents argue that book values are objective
+At the same time it might deviate from the
+economic value because of not considering the
+prospective growth, risk and earnings/cash flow.
+
+--- SLIDE 9 ---
+VALUATION
+DCF value per share
+Ideally suited when fairly credible business plans and cash flow projections are available
+Considered to be scientifically one of the best valuation methods.
+
+--- SLIDE 10 ---
+RELATIVE VALUATION
+Success depends on the ability of identifying companies which are having similar growth, risk profile etc.
+
+--- SLIDE 11 ---
+PURCHASE OF A DIVISION/PLANT
+If firm A purchases a plant or factory or business division of firm B, from the point of firm B it represents a divestiture. Purchases (and divestitures) are expected to grow in importance in the years to come as firms restructure themselves with greater freedom in the more liberalized industrial environment.
+
+--- SLIDE 12 ---
+TAKEOVERS
+A takeover generally involves the acquisition of a certain
+block of equity capital of a company which enables the
+acquirer to exercise control over the affairs of the
+company.
+
+--- SLIDE 13 ---
+DIVESTITURES
+Mergers, asset purchases, and takeovers lead to expansion in some way or the other. They  are based on the principle of synergy which says  2 + 2 = 5!
+Divestitures, on the other hand, involve some kind of contraction. It is based on the principle of “anergy” which says 5 – 3 = 3!
+Among the various methods of divestiture, the more important ones are partial sell-off, demerger (spinoff and split-up), and equity carveout. Note that some scholars define divestitures rather narrowly as partial selloff. We define divestitures more broadly to include partial selloffs, demergers, and so on.
+
+--- SLIDE 14 ---
+PARTIAL SELL-OFF
+A partial selloff, also called slump sale, involves the sale of a business unit or plant of one firm to another.  It is the mirror image of a purchase of a business unit or plant.
+From the seller’s perspective, it is a form of contraction; from the buyer’s point of view it is a form of expansion..
+Motives for Sell off
+Raising capital
+Curtailment of losses
+Strategic realignment
+Efficiency gain
+
+--- SLIDE 15 ---
+DEMERGERS
+A demerger results in the transfer by a company of one or more of its undertakings to another company.  The company whose undertaking is transferred is called the demerged company and the company (or the companies) to which the undertaking is transferred is referred to as the resulting company.
+A demerger may take the form of a spinoff or a split-up. In a spinoff an undertaking or division of a company is spun off into an independent company. After the spinoff, the parent company and the spun off company are separate corporate entities. In a split-up, a company is split up into two or more independent companies.  As a sequel, the parent company disappears as a corporate entity and in its place two or more separate companies emerge.
+
+--- SLIDE 16 ---
+EQUITY CARVEOUT
+In an equity carveout, a parent company sells a portion of its equity in a wholly owned subsidiary.  The sale may be to the general investing public or to a strategic investor.
+An equity carveout differs from a spin off in the following ways: (a) In a spinoff the shares of the spun off company are distributed to the existing shareholders of the parent company, whereas in an equity carveout the shares are sold to new investors.  (b) An equity carveout brings cash infusion to the parent company, whereas a spin off does not.
+Equity carveouts are undertaken to bring cash to the parent and to induct a strategic investor in a subsidiary.
+
+--- SLIDE 17 ---
+LEVERAGED BUYOUT
+A leveraged buyout involves transfer of ownership consummated mainly with debt. While some leveraged buyouts involve a company in its entirety, most involve a business unit of a company. After the buyout, the company (or the business unit) invariably becomes a private company.
+What Does Debt Do?  A leveraged buyout entails considerable dependence on debt. What does it imply? Debt spurs management to perform whereas equity lulls management to relax and take things easy.
+Risks and Rewards  The sponsors of a leveraged buyout are lured by the prospect of wholly (or largely) owning a company or a division thereof, with the help of substantial debt finance. They assume considerable risks in the hope of reaping handsome rewards. The success of the entire operation depends on their ability to improve the performance of the unit, contain its business risks, exercise cost controls, and liquidate disposable assets. If they fail to do so, the high fixed financial costs can jeopardize the venture.
+
+--- SLIDE 18 ---
+PRIVATISATION
+Since the 1950s, governments in many developing countries, including India, relied on the public sector to accelerate development and achieve a more equitable regional dispersal of industries. In several countries, the public sector attained “commanding heights” of the economy.
+From late 1970s, however, serious concerns have been raised about the effectiveness and efficiency of public enterprises.  As a result, a number of countries have taken steps in the direction of privatization which essentially involves transfer of ownership (generally represented by equity shares), partial or total, of public enterprises from the government to individuals and non – government institutions.

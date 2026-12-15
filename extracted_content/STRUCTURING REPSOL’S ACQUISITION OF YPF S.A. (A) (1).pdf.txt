@@ -1,0 +1,3527 @@
+--- PAGE 1 ---
+UV2479 
+Rev. Feb. 11, 2014 
+ 
+ 
+ 
+This case was prepared from public information by Fernanda Pasquarelli and Pablo I. Ciano under the supervision of 
+Professor Robert F. Bruner. The financial support of the Batten Institute is gratefully acknowledged. Copyright 
+© 2000 by the University of Virginia Darden School Foundation, Charlottesville, VA. All rights reserved. To order 
+copies, send an e-mail to sales@dardenbusinesspublishing.com. No part of this publication may be reproduced, 
+stored in a retrieval system, used in a spreadsheet, or transmitted in any form or by any means—electronic, 
+mechanical, photocopying, recording, or otherwise—without the permission of the Darden School Foundation.  
+ 
+ 
+ 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+ 
+ 
+Repsol will seek to negotiate with YPF to achieve a successful integration of the two 
+companies. 
+—Repsol S.A.1 
+ 
+It was a shock to Alfonso Cortina, Repsol’s chief executive, when he was cold-
+shouldered at his first YPF board meeting…The Argentine company, under the 
+leadership of Roberto Monti, appeared determined to resist Mr. Cortina’s efforts to 
+start integrating the companies’ activities.2 
+ 
+ 
+In early April 1999, Repsol chair and CEO Alfonso Cortina reflected on the resistance of 
+YPF to his firm’s overtures. Repsol was the dominant oil company in Spain and the 13th largest 
+in the world in reserves. Seeking oil reserves and the advantages of larger scale, Cortina had 
+embarked on a strategy of acquiring oil assets throughout Latin America. He began to acquire 
+Yacimientos Petroliferos Fiscales S.A. (YPF) when the Argentine government announced that it 
+would sell its block of shares in the firm. YPF was the largest oil company in Argentina, and the 
+12th largest in reserves. YPF management had resisted negotiating a friendly acquisition. To 
+complete a takeover of the firm, Cortina would need to appeal directly to the shareholders in the 
+form of a tender offer to purchase their shares. Unsolicited tender offers were extremely rare 
+events in cross-border merger and acquisitions (M&A) and especially between developed and 
+developing economies. It was very important to Repsol’s management that any offer would 
+receive the support of YPF’s shareholders and repel potential competitors. A tender offer of that 
+magnitude would be the biggest ever by a Spanish company, and the biggest ever in the energy 
+sector.  
+ 
+The first step in planning the tender offer was to settle on the amount of consideration 
+Repsol would pay for the 85% of YPF it did not already own. Cortina had decided to offer 
+                                                          
+1 “Presentation to Security Analysts on 22 January 1999,” www.repsol.com (accessed January 27, 2000). 
+2 “Repsol: The Winner Must Oil the Wheels,” Financial Times (accessed January 27, 2000). 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 2 ---
+UV2479 
+ 
+ 
+-2-
+ 
+$44.783 per YPF share. The next step would be to determine the form of payment and financing 
+for the offer. Repsol could offer cash, shares of Repsol stock, or conceivably, a mix of the two. 
+Any cash offer would need to be financed by an issue of debt or equity securities, since the cash 
+reserves of the firm would not meet the total payment of $13.438 billion. Cortina contemplated 
+the three possible financing alternatives. He wondered what the comparative advantages and 
+disadvantages of the alternatives were and how they should be analyzed. 
+ 
+ 
+History of the Transaction 
+ 
+In January 1998, the Argentine government announced its intention to sell its 20.56% 
+holding in YPF that remained after the firm’s privatization several years earlier. But unexpected 
+volatility in the equity markets caused the auction to be delayed. In September, the government 
+invited 16 companies to bid for a block of 14.99%, with a minimum price of $38 per share. Of 
+the 16 invitees, only six signed the confidentiality agreement to gain access to private 
+information about YPF and to gain the right to bid in an auction for the block of YPF shares. 
+These included Repsol, ENI SpA of Italy, Consolidated Natural Gas of Pittsburgh, Argentina’s 
+Perez Companc SA, and Britain’s BP Amoco PLC.  
+ 
+On January 20, 1999, Repsol won the bidding at the minimum price of $38 per share, 
+reflecting the absence of any other bidders. That bid was at a 30% premium to the market price 
+of a few days earlier, $29.25. “It’s a steal,”4 analyst Vinod Sehgal remarked, noting that Repsol 
+would be acquiring YPF’s energy reserves at a comparatively cheap price of $3.65 per barrel. 
+Another analyst team5 opined that the bid was in line with the prevailing EBITDA multiples. 
+ 
+A news report noted: 
+ 
+Repsol is now likely to start a long and arduous courtship with YPF’s loyal 
+shareholders in an attempt to convince them that further integration with Repsol, 
+and its Argentine oil and gas subsidiary Astra…makes sense…YPF’s bylaws say 
+that any buyer who pays a premium for 15% of the company’s shares or more 
+must pay all other shareholders the similar premium in cash. That rule makes an 
+all-cash tender offer for YPF difficult…Repsol is likely to solicit a vote for an 
+extraordinary shareholders meeting and then ask for a change in bylaws allowing 
+for a tender offer via a stock swap. That move is bound to meet with some 
+opposition, if only because there is a wise perception that Repsol has badly 
+managed Astra, which it purchased a few years ago. “It has not struck my 
+                                                          
+3 Figures in this case are quoted in U.S. dollars, consistent with general practice in international oil transactions, 
+and cross-border M&A. Also note that the Argentine peso was convertible into the dollar at parity (i.e., one for one). 
+4 Quotation of Vinod Sehgal in “Repsol Wins Stake in YPF with $2 Billion Bid,” Wall Street Journal, January 
+21, 1999. 
+5 Irene Himona, Rachel Beaver, and Andrew Whittock, “Repsol-YPF: A Quantum Leap,” ABN AMRO, 
+September 6, 1999. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 3 ---
+UV2479 
+ 
+ 
+-3-
+ 
+attention that Repsol is noted for its ability to cut costs and merge companies,” 
+said [one money manager].6 
+ 
+The Argentine government would maintain a “golden share.”7 The government would 
+support a Repsol tender offer for the balance of YPF for a period of three years, including 
+supporting changes to YPF’s bylaws to facilitate an acquisition. Any third party interested in 
+launching a tender offer for 100% of YPF would have to pay a premium of 25% over the price 
+paid by Repsol for its block of YPF. 
+ 
+The securities markets expected Repsol’s management to announce plans to increase 
+control in YPF. Therefore, Alfonso Cortina wanted to make a public announcement before the 
+end of April. It was time to choose a form of payment (stock for stock or all cash) and financing 
+(debt, equity or a combination) for the transaction. Cortina understood that to meet investors’ 
+expectations and to minimize the cost of the acquisition he needed to assess conditions in the 
+current debt and equity global capital markets especially the increasing risk in emerging 
+economies and volatile oil prices. 
+ 
+ 
+Industry Outlook 
+ 
+After a long period of weak oil prices, 1999 was likely to be a year of recovery. Prices 
+had been depressed in 1998, due to the Asian crisis, the expansion of Iraqi oil exports, and warm 
+winters in Europe and North America. But oil prices had increased unexpectedly in recent 
+months, increasing the attractiveness of firms with proven reserves. Inventories of oil in the 
+United States and Asia were contracting as a consequence of strong demand. That, combined 
+with OPEC’s compliance with a landmark agreement reached in March to boost sagging oil 
+prices by slashing daily output by 7%, was driving prices up. The rebound began in late March, 
+and industry analysts predicted that it would likely continue in the future, taking crude prices 
+toward $18 to $20 per barrel. Exhibit 1 shows oil price fluctuations during the last nine years.  
+ 
+Spot oil prices were trading at around $25 per barrel for January 2000 deliveries. Traders 
+seemed anxious about what would happen in March 2000, when the actual OPEC agreement 
+would expire. At one meeting, the oil cartel representatives expressed their interest in stable 
+prices. With strong demand, observers speculated that they might increase production. Industry 
+players still remembered OPEC’s inaction for production restraint during 1998 that drove prices 
+to a 30-year low, below $10 per barrel, seriously damaging the sector’s profitability. 
+                                                          
+6 Irene Himona, Rachel Beaver, and Andrew Whittock. 
+7 Golden shares were a common feature of most privatizations of state-owned enterprises. They were first 
+introduced by the British government in its privatization program that began in the 1980s under the leadership of 
+Prime Minister Margaret Thatcher. In YPF’s case, the golden share would permit the government to exercise veto 
+power in (1) a merger of YPF with any other company, (2) acquisition by any other company of more than 50% of 
+the capital, (3) sales of significant assets involved in exploration and production activities, or (4) dissolution of the 
+company. Unclear was the possible influence of this golden share on the management of YPF.  
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 4 ---
+UV2479 
+ 
+ 
+-4-
+ 
+The natural gas sector also looked promising, especially in Latin America which was 
+enjoying strong demand coupled with the final stages of industry deregulation. The construction 
+of various cross-border pipelines would reduce supply/demand imbalances and would make the 
+product available to countries with perennial need for gas. Experts forecasted expected growth 
+rates of natural gas volumes at 25% for Brazil, 12% for Chile, and 5% for Argentina.  
+ 
+A recent wave of very large mergers had suddenly changed the paradigm of competition 
+in the oil industry. Exhibit 2 compares recently announced “jumbo” deals with Repsol’s 
+contemplated takeover of YPF. Second-tier firms in America and Europe realized that they were 
+too small to compete with the giants for the biggest of the multibillion-dollar projects in risky but 
+important places such as China and Africa. Yet they were not sufficiently focused to compete 
+effectively against niche firms with geographic or technical specialties.  
+ 
+An industry analyst likened the current merger madness to “the rush to find a partner, any 
+partner, at a school dance after the big boys have picked the best ones.” He suggested that 
+remaining firms could try to succeed alone; but to do so they would have to rethink their 
+strategies.  
+ 
+ 
+Repsol S.A. 
+ 
+Repsol was an international integrated oil and gas company. In 1998, it had the largest 
+revenue of any industrial company in Spain. Compared with other large competitors, it was the 
+“oil company without any oil,”8 with 1.1 billion barrels in proven reserves, ranking it 13th after 
+YPF, which had 3.1 billion barrels. 
+ 
+Repsol was founded in 1987, when the Spanish government consolidated various state-
+owned oil and gas assets. Spain sold 24% of the firm to public investors in 1987, another 66% in 
+1996, and the remaining holdings in April 1997. Its shares were quoted on the Madrid Stock 
+Exchange and in the form of ADRs on the New York Stock Exchange .9 
+ 
+Repsol had operations in 26 countries. Since 1996, the firm had been pursuing a strategy 
+to create a new geographical dimension to its operations in markets with high growth potential. 
+Latin America was the center of Repsol’s strategy and accounted for $3 billion invested in the 
+region since 1995. In Latin America, Repsol saw excellent opportunities to reinforce important 
+pillars of its corporate strategy, in particular, the desire to strengthen its upstream business and to 
+strengthen its gas business, exploiting the links to electricity generation. Prior to the YPF bid, 
+Repsol had acquired refining assets in Peru, and 67% of Astra, the fifth-largest energy company 
+in Argentina. Astra derived the bulk of its earnings from exploration and production, and became 
+                                                          
+8 Wall Street Journal, January 21, 1999. 
+9 ADRs (American Depositary Receipts) are receipts issued by U.S. banks to American buyers as a convenient 
+substitute for direct ownership of stock in foreign companies. ADRs are traded on stock exchanges and in the over-
+the-counter market. Foreign companies issue ADRs as a way of reaching the American stock market. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 5 ---
+UV2479 
+ 
+ 
+-5-
+ 
+a platform for the acquisition of other oil assets in Argentina. Cortina intended to merge YPF 
+with Astra,10 which, if it pushed through, would require Repsol to dispose of assets in order to 
+satisfy Argentine antitrust authorities.  
+ 
+Exhibit 3 gives Repsol’s financial statements for 1996, 1997, and 1998. Repsol’s share 
+price had risen 27% to $16.74 at the end of March 1999, from $13.62 at the end of September 
+1998, reflecting the rise in oil prices in early 1999, and the market’s reaction to the YPF deal. 
+Historically, Repsol’s P/E ratio had been similar to its European rivals but below major U.S. 
+competitors. With a market capitalization of $15 billion, Repsol was perceived as a neutral or 
+“hold” stock by securities analysts. Analysts agreed that if Repsol succeeded in a full acquisition 
+of YPF, then the increase in size of the company, its more balanced revenue mix, and its 
+geographical diversity, would help the shares trade at higher earnings and cash flow multiples 
+than in the past. 
+ 
+ 
+YPF S.A. 
+ 
+YPF was Argentina’s largest company, with a market capitalization of $15 billion. It was 
+engaged in the exploration, development, and production of oil and natural gas, in electricity-
+generation activities, and in the refining, marketing, transportation and distribution of oil, as well 
+as in a wide range of petroleum products, petroleum derivatives, petrochemicals and liquid 
+petroleum gas. Exhibit 4 gives YPF’s recent financial statements. 
+ 
+YPF played a key role in Argentina’s energy industry, accounting for 51% of the total 
+estimated crude oil production, 58% of the total domestic and export sales of Argentine natural 
+gas, 51% of the total refining capacity, and 37% of all service stations. The company had been 
+pursuing an aggressive expansion strategy, mainly through joint ventures in areas in which it 
+held concessions.  
+ 
+As part of the government privatization program, YPF completed an initial public 
+offering in 1993. As a result, the Argentine government’s ownership of YPF’s equity was 
+reduced from 100% to approximately 20%. Exhibit 5 contains the current YPF structure of 
+equity ownership. In addition, YPF restructured its internal organization and significantly 
+reduced the number of its employees, from more than 51,000 in December 1990, to 7,500 by 
+December 1993. In December 1998, YPF had approximately 9,500 employees. Thanks to this 
+restructuring, the firm outperformed its peer group of Latin-American oil companies and 
+generally was regarded as an efficiently-run firm. 
+ 
+Despite its low cost structure, strong management, commanding position in Argentina’s 
+downstream industries, and the strong export potential of natural gas to Brazil, YPF’s future 
+performance could be affected by certain risk factors, such as economic and political risks in 
+                                                          
+10 “CMS Keeps Eye on YPF-Repsol Merger,” Alexander’s Gas & Oil Connections, Company News, Latin 
+America, June 11, 1999, www.gasandoil.com (accessed  January 27, 2000). 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 6 ---
+UV2479 
+ 
+ 
+-6-
+ 
+Argentina and other countries where YPF had operations and volatility in oil prices. Argentina’s 
+economy experienced periods of slow or negative growth, high inflation, currency devaluation, 
+and the imposition of exchange rate control measures. In 1991, the currency board system11 that 
+Argentina adopted brought more uncertainty about the peso because it differed from an orthodox 
+currency board system. “An orthodox currency board system had no central bank and no room 
+for discretionary monetary policy. Argentina’s monetary system, in contrast, had a central bank 
+with room for discretionary monetary policy.”12 Moreover, YPF’s revenues in dollars and costs 
+in pesos increased the risks of any change in the exchange rate policy in Argentina. 
+ 
+The tight link between Argentina and other emerging countries amplified uncertainty 
+about the timing of this transaction. Emerging economies seemed to be recovering from the 
+financial collapse that began with the Russian debt moratorium in August 1998, and was 
+followed by the Brazilian currency devaluation on January 13, 1999 (five days before the 
+Argentine auction of YPF shares). Investors remained reluctant to invest in emerging economies. 
+ 
+Foreign petroleum exploration, development, and production activities were subject to a 
+variety of regulatory and political risks, including: foreign exchange controls from other 
+countries, expropriation of property, risks of loss in countries due to civil strife and guerilla 
+activities. Such risks might interrupt YPF’s operations. Exhibit 6 presents the actual sovereign 
+ratings for all the countries where YPF currently had operations, as well as capital market 
+conditions. 
+ 
+Fluctuations in oil prices would affect the timing and reduce the amount of projected 
+capital expenditures related to explorations and development activities, which in turn, could have 
+a negative effect on YPF’s ability to replace reserves. The ability to replace reserves was a 
+crucial factor for companies in the commodity sector, because it suggested the company’s ability 
+to continue in the business. Credit ratings and cost-of-financing depended not only on the level 
+of reserves but also on their estimated average life. For this reason, YPF’s exposure to oil prices 
+could ultimately increase investors’ concerns about the future outlook for YPF. 
+ 
+ 
+M&A Environment13 
+ 
+M&A activity worldwide exploded from 1994 to 1998: the value of announced European 
+transactions had grown at a compound average rate of 42%. In the first quarter of 1999, 
+announced deals in Europe amounted to $449 billion, compared with $128 billion a year earlier. 
+This reflected increases in both the number of deals and in the average transaction size. European 
+M&A activity was driven by both global influences (such as deregulation, globalization, buoyant 
+                                                          
+11 Steve H. Hanke and Kurt Schuler, “A Dollarization Blueprint for Argentina,” Foreign Policy Briefing, Cato 
+Institute, March 11, 1999, 1. Note: Under Argentina’s currency board system, the peso trades at a fixed rate one to 
+one with the dollar and is convertible on demand. 
+12 Hanke and Schuler, 8. 
+13 This section draws certain facts from presentations at the Mergers and Acquisitions Conference, Credit Suisse 
+First Boston, May 14, 1999. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 7 ---
+UV2479 
+ 
+ 
+-7-
+ 
+equity markets, etc.), and European-specific influences (such as the creation of the European 
+Monetary Union, pressure by governments to create “national champions,” and consolidation of 
+previously fragmented markets.) 
+ 
+In Latin America, many of the same forces exerted influence on M&A activity, though 
+with an emerging markets twist. Generally, the liberalization of markets through trade, 
+deregulation, and privatization pushed firms to use their resources more efficiently. The rise of 
+regional trading blocs (such as Mercosur) and globalization made it attractive for foreign buyers 
+to establish “regional platforms” for business activities and further acquisitions in key markets. 
+As business and capital markets matured, equity market volatility in those markets gradually 
+declined. Strengthening business fundamentals and relatively low valuations meant that business 
+assets might be acquired at reasonable prices. Those factors combined to create a compelling 
+argument for foreign and domestic firms to seek to acquire in emerging markets. 
+ 
+M&A activity in Latin America had increased at a compound rate of 58% from 1995 to 
+1998. Latin American deal volumes in 1997 and 1998 were greater than the previous 10 years 
+combined. European-based acquirers had increased their activity by four times between 1996 and 
+1998. Acquisition activity was not slowed by the Brazilian crisis in early 1999. Seventy-five 
+percent of recent transactions were in Brazil, Argentina, and Mexico. Seventy-three percent of 
+M&A volume occurred in capital-intensive industries. 
+ 
+ 
+Motives for the Acquisition 
+ 
+Repsol management noted several advantages from this transaction: 
+ 
+ Geographic diversification. YPF would deepen Repsol’s business base in Argentina and 
+give it a material presence in other Latin American countries. 
+ Business diversification. Repsol’s activities were concentrated in the “downstream” 
+segment of the oil industry: refining and marketing. YPF had a substantial presence in 
+exploration and production. Also, YPF would add a significant activity in natural gas. 
+ Acquisition of reserves. The transaction would convey YPF’s substantial reserves at 
+relatively low average price. 
+ Competitive 
+pre-emption. 
+Acquiring 
+this 
+dominant 
+competitor in Latin America would deny other oil 
+companies access to this market. YPF had a strong brand in 
+Latin America. 
+ Critical mass. The transaction would elevate Repsol in the 
+league tables of integrated oil companies. This would permit 
+the exploitation of some economies of scale. More 
+importantly, it would create the financial strength to permit 
+exploration for new reserves and more aggressive 
+marketing. 
+Rank of Repsol-YPF among 
+European and American 
+Integrated Oil Companies: 
+Total assets 
+ 
+8th 
+Operating Revenues 
+9th 
+Operating Income 
+7th 
+Net Income 
+ 
+6th 
+Oil & Gas Production 
+9th 
+Oil & Gas Reserves 
+7th 
+Service Stations  
+8th 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 8 ---
+UV2479 
+ 
+ 
+-8-
+ 
+The precipitous decline in oil prices during 1998 (West Texas Intermediate grade was 
+down by 34% over that year), had encouraged several high profile consolidations in the oil and 
+gas sector. Cost savings, economies of scale, concentration and consolidation of capital spending 
+motivated those mergers. Repsol’s full takeover of YPF, however, was driven by a strategic step 
+to take advantage of a unique opportunity. 
+ 
+For Repsol, the acquisition of YPF represented an opportunity to meet a number of its 
+ambitions quickly. It would create an entity with a much better balance in a business sense, given 
+that YPF’s upstream business counterbalanced Repsol’s orientation to the downstream. Exhibit 
+7 shows the impact of the acquisition on Repsol’s revenue sources. For both companies, the 
+combined entity represented a geographical diversification from focused country-based current 
+operations.  
+ 
+The acquisition reflected Repsol’s four strategic objectives:14 
+ 
+1. Grow Upstream: YPF would strengthen Repsol’s upstream business; oil and gas reserves 
+would grow by more than four times; oil and gas production would rise by 4.3 times. 
+2. Expand internationally: YPF would triple Repsol’s presence in Latin America with 50% 
+of the new group’s total assets.  
+3. Diversify into gas/power generation: YPF would raise gas production eightfold. 
+4. Retain domestic market share: YPF’s acquisition would complement Repsol’s dominance 
+in the Spanish market.  
+ 
+ 
+Synergies 
+ 
+Repsol’s operating management believed that a combination of Repsol and YPF would 
+yield synergies in three areas: 
+ 
+ Cost savings after tax of $80 million in 1999, rising to $300 million to $350 million by 
+the end of 2000, achieved primarily through merging YPF and Astra. That savings 
+amounted to 1.6% of the combined cost base of the two firms in 1998, and compared 
+with 7.1% savings in the BP-Amoco deal. Some analysts believed that this estimate was 
+too conservative and that the cost savings might amount to $500 million 
+by 2002. 
+ More focused capital expenditure. By combining the two entities, the sum of the  
+two companies’ capital expenditure in the period 1999-2002 could be reduced from $15.6 
+billion to $13.6 billion, which would conserve cash as well as reduce net interest expense.  
+                                                          
+14 Himona, Beaver, and Whittock. 
+ 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 9 ---
+UV2479 
+ 
+ 
+-9-
+ 
+ Better balance between upstream and downstream operations. A better balance would 
+generate increases in revenue from the enhanced integration and capital efficiency of the 
+new group. Those pretax synergies would start at $50 in 1999 and 2000, and were 
+expected to reach $200 in 2003.  
+ 
+Repsol’s managers also expected to divest noncore assets by 2002, yielding $2.5 billion after 
+taxes. 
+ 
+ 
+Financial Effects of the Combination 
+ 
+Analysts believed that the new company, compared to the old Repsol, would have lower 
+earnings volatility due to its more balanced source of profits (upstream versus downstream). At 
+the same time it would have increased sensitivity to oil prices as a consequence of higher 
+exposure to exploration and production activities. In sum, Repsol-YPF would enjoy lower 
+earnings volatility at the expense of higher oil price sensitivity. 
+ 
+The acquisition of YPF by Repsol might increase Repsol’s financial risk. The cost of 
+capital might increase due to the political and economic risks that operations in an emerging 
+region would bring. If the cost of capital were higher in developing countries than in developed 
+countries, then it would seem that YPF’s cost of capital would be higher than Repsol’s. 
+Combining the two firms could, therefore, result in a higher WACC after acquisition than for 
+Repsol on a stand-alone basis, since 40% of the assets were going to be located in Argentina.  
+ 
+Repsol’s capital structure and cost of capital would both be affected by the transaction. 
+First, the diversification of business activities would affect the perceived operating risk of the 
+new firm. Second, any choice of form of payment and transaction financing would affect the 
+perceived financial risk of the firm. The cost of capital would be affected by leverage choices 
+and investors’ beliefs about default risk. Exhibit 8 describes the calculation of the WACC for 
+YPF (12.55%), Repsol (8.14%) and the new firm, Repsol-YPF (10.6%, if the all-debt financing 
+alternative were chosen, or 11.07% with all-equity financing).  
+ 
+ 
+Form of Payment 
+ 
+Repsol’s management intended to make a tender offer to buy the 85.01% of YPF’s shares 
+that it did not own, at a price of $44.78 a share. A tender offer was simply a bid to acquire shares 
+of another firm, made directly to the shareholders of the target. Cortina needed to make a final 
+recommendation on the form of payment (i.e., cash, Repsol shares, or a combination).  
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 10 ---
+UV2479 
+ 
+ 
+-10-
+ 
+A reporter wrote: 
+ 
+Repsol had always planned to mount a stock rather than a cash offer to secure 
+control of its prey. But with the YPF board opposed, a messy struggle to change 
+YPF’s statutes…appeared inevitable.15 
+ 
+Endesa, a Spanish electric power company, had acquired the Chilean power company Enersis, 
+and had attempted to assume control through a change in the latter’s bylaws, but encountered 
+resistance from Enersis. The cash deal seemed to be the easiest option to implement, because the 
+acquisition could have been made based on the current YPF bylaws. The difficulty Endesa 
+experienced in Chile did not set a promising precedent.  
+ 
+In a cash transaction, YPF’s shareholders would receive a fixed price and would not 
+participate in any additional gains or losses after the acquisition. Depending upon their 
+expectations and uncertainties in the market, this option could be very attractive. This alternative 
+would also signal the serious intention of Repsol’s management to achieve the strategic 
+synergies and to implement the growth strategy in Latin America.  
+ 
+In view of YPF’s and Repsol’s similar size, however, some analysts believed a cash offer 
+would be outside Repsol’s financing capabilities. In addition, the short-term balance sheet risk 
+that would be created by the abrupt increase in debt concerned Cortina. Financing would have to 
+be arranged almost simultaneously with the cash offer to minimize the balance sheet risk and 
+persuade YPF shareholders that Repsol could consummate the transaction. 
+ 
+On the other hand, a stock-for-stock deal offered important advantages. It would not be 
+immediately taxable to YPF shareholders. Depending on the final price and capital gains 
+obtained, YPF’s shareholders might prefer a stock deal over cash in order to defer taxes. But a 
+stock-for-stock deal might not be the best alternative given that Repsol’s shares had recently 
+under-performed the European market index by 19%.  
+ 
+ 
+Financing a Possible Cash Bid 
+ 
+To support a cash bid, Repsol would have to put together a financing consortium to 
+provide $13.4 billion of cash. But Alfonso Cortina needed to decide on the most effective way to 
+finance this cash outlay in the long run. The financial staff had analyzed three alternatives for 
+financing a cash bid based on certain assumptions.  
+                                                          
+15 “Repsol: The Winner Must Oil the Wheels,” Financial Times (accessed January 27, 2000). 
+ 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 11 ---
+UV2479 
+ 
+ 
+-11-
+ 
+Alternative 1: Financing with debt 
+ 
+Cortina explored financing a $13.4 billion cash offer by issuing a global bond. The 
+possible terms of such an offer were not completely certain. Cortina asked his finance staff to 
+recommend the possible structure of a globally issued bond including, currency, maturity 
+structure, coupon rate, fixed/floating rate, required yield, covenants, placement, etc. There were 
+many variables to be defined in a short period of time. 
+ 
+The success of the bond issue would depend on the current situation in the debt capital 
+markets. Two important crises recently affected the debt market. The first, triggered by the 
+Russian debt moratorium in August 1998, caused a huge outflow of foreign investment from 
+emerging economies, mainly in Asia and Latin America. The second crisis occurred in early 
+January 1999, when Brazil sustained one of the most dramatic currency devaluations in its 
+history. Once more, investors moved their portfolios to less risky instruments, such as U.S. 
+treasury bonds.  
+ 
+Even though there were many uncertainties in the debt capital markets, Repsol’s 
+management was aware that debt financing tended to be cheaper than equity. If Repsol were 
+successful in issuing the global bond, its net debt could move up sharply. Repsol’s board was 
+eager to capture the value represented by the tax benefits originating from tax shields. Moreover, 
+the decrease in the combined enterprise’s cost of capital was a factor that would create value for 
+shareholders, especially in a scenario with the future acquisitions and capital expenditures that 
+YPF was already projecting. 
+ 
+Possibly enhancing the chance of debt financing was the fact that Repsol had already 
+proven it could do a global bond offering. In early February 1999, Repsol issued a global bond 
+for 1.1 billion euros at an interest rate of 3.81%, or only 45 basis points above the benchmark 
+German government five-year bond rate. This was the largest fixed income offer carried out by a 
+Spanish company in international financial markets and the second-largest ever denominated in 
+euros. The purpose of the issue was to refinance the payment by Repsol for the Argentine 
+government’s shares in YPF. 
+ 
+Still, Cortina was reluctant to accept the debt offering as the best way to finance the 
+tender offer for YPF’s shares. A sudden increase in Repsol’s leverage would almost certainly 
+trigger a downgrade in Repsol’s debt ratings and an increase in the cost of debt. Exhibit 9 gives 
+the S&P rating categories associated with different financial ratios. Cortina was determined 
+to maintain a solid investment-grade rating—indeed, he aimed for a rating of no less than a 
+single-A during 2000. In addition to the predictable effect on debt rating, increased leverage 
+would undermine Repsol’s ability to meet unforeseen financing requirements as they arose. 
+Exhibit 10 presents an assessment of the probability of default for Repsol under the three 
+financing alternatives. 
+ 
+ 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 12 ---
+UV2479 
+ 
+ 
+-12-
+ 
+YPF’s strength in “upstream” activities meant that the oil price level and trend would be 
+crucial in determining the profitability of the new company. The all-debt option was highly 
+sensitive to price changes since the company’s repayment capacity was strongly linked to the 
+macro conditions in the sector. 
+ 
+Among the many other concerns he had, Alfonso Cortina was not sure about investors’ 
+reactions to this huge debt issuance. There was also uncertainty about the final price or yield of 
+the bond given the recent global financial crises in Russia and Brazil. Was the market ready for 
+financing new investments in emerging markets? Was there liquidity for a $13.4 billion bond 
+offer? How would the market react to the offer? What would a bond issue signal to the investor 
+community?  
+ 
+According to the industry practice and to Repsol practice, long-term bonds were the most 
+typical source of debt finance. In the 1990s, investment-grade corporations issued bonds with 
+maturities ranging from eight to 17 years and coupon rates from 6% to 8%. Cortina, however, 
+was aware that market conditions might have changed.  
+ 
+To keep the investment grade rating, the maturity would have to be shorter, around five 
+years. And the coupon rate would have to include a spread of 300 basis points over U.S. treasury 
+yields, reflecting the uncertainties relating to the size of the deal and the timing of the debt 
+issuance in the capital markets. 
+ 
+Alternative 2: Financing a cash transaction with an issue of common equity 
+ 
+The second option consisted of a bridge loan followed by a global stock issuance after the 
+acquisition had been consummated16. Although the Latin-American debt capital market was 
+showing some signs of recovery after the Brazilian devaluation, with bond yields falling at a fast 
+pace and the equity capital market rebounding to record highs, analysts were not convinced that 
+the financial crisis was completely under control.  
+ 
+Even though the outlook for the equity capital markets was cloudy, Cortina wanted to 
+examine the implications of an equity transaction as an alternative to financing the $13.4 billion 
+cash payment.  
+ 
+An issue of common equity offered some significant advantages. With an all-equity 
+financing, the combined enterprise would maintain or expand its unused debt capacity, and as a 
+consequence, would be prepared to take advantage of sudden acquisition opportunities, 
+especially considering YPF’s strategy of aggressive growth in Latin America. Under that option, 
+Repsol could maintain its coverage ratios and its credit ratings. 
+ 
+                                                          
+16 A global offering would include listings in the following stock exchanges: Madrid, New York, London, 
+Frankfurt, and Buenos Aires.  
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 13 ---
+UV2479 
+ 
+ 
+-13-
+ 
+On the other hand, Repsol’s board was concerned about the impact of an all-equity 
+transaction on the cost of capital of the enterprise. How would the benefit of less gearing impact 
+the cost of capital? Would the less-leveraged firm bring more focus on business risk?  
+ 
+Repsol’s shareholders were also concerned not only about the impact on earnings due to 
+dilution, but also about the stock price reaction after the announcement of the financing. Demand 
+for Repsol and YPF shares could be seriously affected by investors’ perceptions about the future 
+value of the enterprise. An all-equity transaction would be highly dependent on Repsol’s share 
+price. Was Repsol’s stock being traded at a fair value? Overvaluation or undervaluation of the 
+stock could bring key information about investors’ perceptions regarding the value of the new 
+enterprise. Exhibit 11 shows YPF’s and Repsol’s historic stock prices. 
+ 
+Another issue that concerned management about the all-equity option was which type of 
+investor would be the target clientele for Repsol’s new shares. At the time of deciding between 
+an all-cash or all-stock offer, it was clear that exchanging the YPF shares for paper in Repsol―a 
+Spain-based company―would have led to a large proportion of those holders selling their 
+Repsol shares after the deal since most of YPF shares were held in emerging markets funds 
+where the shares in new Repsol-YPF would not fit the pure emerging markets profile. It was not 
+clear how the market would view a combined company that had 50% of its assets in developing 
+countries. Assessing that perception was important to determine the potential demand for and 
+success of the new shares offering.   
+ 
+Alternative 3: Finance a cash offer with a mix of debt and equity  
+ 
+A third option consisted of a mix of equity, equity-linked instruments, and debt. The 
+finance staff modeled the following structure: 
+ 
+1. A global syndicated bank loan would finance the cash offer. This loan would be repaid by 
+a series of issuances of long-term securities. 
+2. Issuance of $7.5 billion of common equity within six months of the transaction. 
+3. Refinance the remainder of the debt with $6 billion of long-term public debt issues. This 
+would occur in a 12-to-18-month timeframe. That debt would carry a 9% coupon rate at 
+an A-rating, assuming Repsol could meet the requirements for that rating.  
+ 
+This alternative was by far the most complex and would need to be completed in more 
+than one phase. Less reliance on equity financing would reduce the dilution in earnings per share 
+for the current Repsol shareholder, but it would also result in higher leverage.  
+ 
+This alternative, while bringing the advantages and disadvantages of the two pure ones, 
+also added a timing concern. Given the complexity of the transaction, it required a medium-term 
+schedule of debt and equity issuances that would keep management busy in order to correctly 
+launch each transaction. That fact could bring anxiety to the market that would prefer 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 14 ---
+UV2479 
+ 
+ 
+-14-
+ 
+management to focus more on the implementation of the merger and less on the financial side of 
+the deal.   
+ 
+Exhibit 12 provides a valuation analysis for the combined enterprise. Exhibit 13 presents 
+the balance sheet for Repsol-YPF under the three financing alternatives. Exhibit 14 presents an 
+analysis of potential EPS dilution under the all-debt alternative. Exhibit 15 gives comparative 
+financial information on peer firms in the oil sector. 
+ 
+ 
+Conclusion 
+ 
+Alfonso Cortina reviewed the analysis and assembled data. It remained for him to 
+examine the tradeoffs among the alternatives and make a recommendation. He would want to 
+give special attention to how he should frame his recommendation to Repsol’s board of directors. 
+Strategic goals would be a significant influence on the board’s willingness to endorse a 
+recommendation. All of this would need to occur quickly to preempt any actions by competitors 
+and any turbulence in capital markets and oil markets. 
+ 
+ 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 15 ---
+UV2479 
+ 
+ 
+-15-
+ 
+Exhibit 1 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Oil Prices, 1991–99 
+ 
+Source: Bloomberg Financial Services. 
+ 
+ 
+Oil Price, US Dollars per Barrel, Brent Crude
+10
+12
+14
+16
+18
+20
+22
+24
+26
+28
+30
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 16 ---
+UV2479 
+ 
+ 
+-16-
+ 
+Exhibit 2 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Information on Selected Recent Jumbo M&A Transactions 
+ 
+Buyer
+Exxon
+British Petroleum
+BP Amoco
+Repsol
+Target
+Mobil
+Amoco
+Atlantic Richfield
+YPF
+Announcement Date
+1-Dec-98
+11-Nov-98
+1-Apr-99
+TBA
+Value of equity bid only ($ bn)
+$78,945
+$48,174
+$27,233
+$13,438
+Value of equity bid and debt assumed ($ bn)
+$86,399
+$55,040
+$33,702
+$17,437
+Form of Payment
+Stock
+Stock
+Stock
+TBA
+Accounting
+Pooling
+Pooling
+Purchase
+TBA
+Lockup Option
+Exxon received right to 
+acquire 14.9% of Mobil 
+at 3.1% discount from 
+offer price.
+Amoco granted BP an 
+option to acquire up to 
+19.9% of shares at 72% 
+discount from offer price.
+none
+14.99 % pre-existing 
+stake from Argentine 
+government auction
+Attitude
+Friendly
+Friendly
+Friendly
+Unsolicited
+Valuation Multiples for Target
+Price/Book
+4.19
+3.07
+3.53
+2.19
+Price/Earnings
+27.89
+23.18
+nmf
+27.31
+Ent. Val./Sales
+1.37
+1.60
+3.12
+3.65
+Ent. Val./EBITDA
+na
+9.33
+133.20
+9.41
+Ent. Val./Opng. Income
+5.28
+16.66
+na
+na
+Premium of Bid over stock price 4 weeks prior
+32%
+22%
+54%
+42%
+Source: Securities Data Company, Merger and Acquisitions Transactions Database.
+ 
+ 
+Note: TBA = to be announced. 
+ 
+ 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 17 ---
+UV2479 
+ 
+ 
+-17-
+ 
+Exhibit 3 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Repsol Financial Statements 
+ 
+ 
+Balance Sheet
+1997
+1998
+Cash
+1,088
+$       
+1,144
+$         
+Accounts Receivable
+2,907
+         
+3,185
+           
+Inventory
+1,365
+         
+1,142
+           
+Total Current Assets
+5,360
+         
+5,472
+           
+Total Non-current Assets
+12,884
+       
+13,033
+         
+Total Assets
+18,244
+       
+18,505
+         
+Accounts Payable
+3,520
+         
+3,674
+           
+Short Term Debt
+1,716
+         
+2,574
+           
+Total Current Liabilities
+5,236
+         
+6,248
+           
+Total Non-Current Liabilities
+4,382
+         
+3,617
+           
+Total Liabilities
+9,617
+         
+9,866
+           
+Minority Interest
+1,873
+         
+1,629
+           
+Shareholders' equity
+6,754
+         
+7,010
+           
+Total Liabilities&Shareholders' equity
+18,244
+       
+18,505
+         
+Income Statement
+1996
+1997
+1998
+Net Sales
+21,891
+$     
+21,920
+$     
+22,227
+$       
+Cost of Sales
+(20,325)
+     
+(20,324)
+      
+(20,285)
+       
+Operating Income
+1,566
+         
+1,596
+         
+1,942
+           
+Amortization of Goodwill
+(7)
+              
+(26)
+             
+(28)
+              
+Other income (expenses), net
+(11)
+            
+39
+              
+(62)
+              
+Net Financial Items
+(64)
+            
+(171)
+           
+(200)
+            
+Net Income before tax
+1,484
+         
+1,438
+         
+1,652
+           
+Income Tax
+(436)
+          
+(416)
+           
+(465)
+            
+Minority Interest
+(109)
+          
+(161)
+           
+(162)
+            
+Net Income before preferred stock dividends
+939
+            
+861
+            
+1,025
+           
+Net Income
+939
+            
+861
+            
+1,025
+           
+Shares Outstanding
+900
+            
+900
+            
+900
+              
+Earnings per share
+1.04
+$         
+0.96
+$         
+1.14
+$           
+N.B.: Shares outstanding and earnings per share are restated to reflect a stock split and recapitalization of 
+Repsol that occurred in April 1999.
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 18 ---
+UV2479 
+ 
+ 
+-18-
+ 
+Exhibit 4 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+YPF Financial Statements 
+ 
+ 
+Balance Sheet
+1996
+1997
+1998
+1999E
+2000E
+2001E
+Cash
+90
+142
+70
+88
+279
+409
+Accounts Receivable
+1193
+1132
+1177
+1070
+1193
+1316
+Inventory
+282
+              
+324
+            
+308
+            
+329
+362
+400
+Total Current Assets
+1,565
+           
+1,598
+         
+1,555
+         
+1,487
+      
+1,834
+      
+2,125
+      
+Total Non-current Assets
+10,519
+         
+11,163
+       
+11,591
+       
+11926
+12369
+12824
+Total Assets
+12,084
+       
+12,761
+     
+13,146
+     
+13,413
+   
+14,203
+    
+14,949
+  
+Accounts Payable
+886
+              
+882
+            
+788
+            
+839
+935
+1031
+Debt (S+L)
+1,485
+           
+2,088
+         
+1,634
+         
+1652
+1668
+1684
+Total Current Liabilities
+2,371
+           
+2,970
+         
+2,422
+         
+2,491
+      
+2,603
+      
+2,715
+      
+Total Non-Current Liabilities
+3,189
+           
+2,698
+         
+3,364
+         
+3230
+3425
+3419
+Total Liabilities
+5,560
+         
+5,668
+       
+5,786
+       
+5,721
+     
+6,028
+      
+6,134
+    
+Minority Interest
+150
+              
+153
+            
+151
+            
+160
+171
+185
+Shareholders' equity
+6,374
+           
+6,940
+         
+7,209
+         
+7532
+8004
+8630
+Total Liabilities&Shareholders' equity
+12,084
+       
+12,761
+     
+13,146
+     
+13,413
+   
+14,203
+    
+14,949
+  
+Income Statement
+1996
+1997
+1998
+1999E
+2000E
+2001E
+Net Sales
+5,937
+6,144
+5,500
+5,649
+5,846
+6,128
+Cost of Sales
+(3,616)
+(3,730)
+(3,594)
+(3,594)
+(3,594)
+(3,594)
+Gross Profit
+2,321
+2,414
+1,906
+2,055
+2,252
+2,534
+SG&A
+(782)
+(782)
+(760)
+(760)
+(760)
+(760)
+Operating Income (EBIT)
+1,539
+1,632
+1,146
+1,295
+1,492
+1,774
+Income on Long-term investments
+25
+37
+26
+25
+45
+50
+Other income (expenses), net
+(93)
+(50)
+(44)
+(15)
+(18)
+(35)
+Net Financial Items
+(246)
+(239)
+(264)
+(316)
+(280)
+(285)
+Net Income before tax
+1,225
+1,380
+864
+989
+1,239
+1,504
+Income Tax
+(369)
+(479)
+(264)
+(306)
+(382)
+(466)
+Minority Interest
+(12)
+(15)
+(11)
+(10)
+(12)
+(13)
+Net Income before preferred stock dividends
+844
+886
+589
+673
+845
+1,025
+Dividend requir.on pref.stock of controlled companies
+(27)
+(9)
+(9)
+(2)
+0
+0
+Net Income
+817
+877
+580
+671
+845
+1,025
+Shares Outstanding
+353
+353
+353
+353
+353
+353
+Earnings per share
+2.31
+             
+2.48
+           
+1.64
+           
+1.90
+        
+2.39
+        
+2.90
+        
+Cash Flow 
+1996
+1997
+1998
+1999E
+2000E
+2001E
+Cash Flow from Operating Activities 
+Net Income
+817
+877
+580
+671
+846
+1,025
+Adjustments
+Depreciation and Amortization
+1,065
+1,093
+1,061
+1,131
+1,230
+1,323
+Change in assets and liabilities
+810
+75
+(1)
+247
+67
+76
+Net Cash Flow from Operating Activities 
+2,692
+2,045
+1,640
+2,049
+2,143
+2,424
+Cash Flow from Investing Activities 
+Acquisition of Fixed Assets
+(1,817)
+(1,593)
+(1,351)
+(1,400)
+(1,600)
+(1,700)
+Acquisitions of Long-Term Investments and Intangible As
+(76)
+(151)
+(122)
+(129)
+(137)
+(145)
+Net Proceeds on Sale of Investments
+43
+50
+(67)
+(71)
+(75)
+(80)
+Other
+28
+39
+31
+33
+34
+36
+Net Cash Flow from Investing Activities 
+(1,822)
+(1,655)
+(1,509)
+(1,567)
+(1,778)
+(1,889)
+Cash Flow from Financing Activities 
+Proceeds from Loans
+1,964
+52
+115
+0
+0
+0
+Preferred Shares Redemption
+(281)
+(63)
+0
+0
+0
+0
+Payments of Loans
+(2,261)
+0
+0
+(100)
+200
+0
+Dividends Paid
+(293)
+(319)
+(326)
+(349)
+(373)
+(399)
+Net Cash Flow from Financing Activities 
+(871)
+(330)
+(211)
+(449)
+(173)
+(399)
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 19 ---
+UV2479 
+ 
+ 
+-19-
+ 
+Exhibit 5 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+YPF Shareholding Structure before and after Argentine Government Sale 
+ 
+ 
+Shareholding Structure as of December 1998 
+ 
+YPF shares outstanding included 353,000,000 shares of common stock, with a par value 
+of Argentine 10 pesos and one vote per share, which were fully subscribed, paid-in and 
+authorized for stock exchange listing. There had been no change in the number of shares since 
+YPF’s privatization in 1993. At the end of December 1998, YPF’s shares were divided into four 
+classes, as detailed below: 
+ 
+ 
+(1) The Argentine Government owned one “golden share” and could retain it indefinitely. 
+(2) 50% of the public shares were held by U.S. investors, mainly emerging market mutual 
+funds.  
+ 
+YPF Shareholding Structure as of February 1, 1999 
+ 
+In January 1999, the Argentine Government sold to Repsol 52,914,700 Class A shares in 
+block (14.99% of YPF’s shares) at $38 per share, which were converted to Class D shares. 
+ 
+ 
+(1) The Argentine government kept the “golden share.” 
+Owner  
+Number of Shares 
+Type of Share 
+Percentage of 
+Capital Stock 
+Government (1) 
+72,602,289 
+Class A 
+20.56% 
+Provinces 
+16,552,797 
+Class B 
+4.68% 
+Employees  
+1,505,475 
+Class C 
+4.26% 
+Public (2) 
+263,339,439 
+Class D 
+70.5% 
+Owner 
+Number of Shares 
+Type of Share 
+Percentage of 
+Capital Stock 
+Government (1) 
+19,687,589 
+Class A 
+5.57% 
+Provinces 
+16,552,797 
+Class B 
+4.68% 
+Repsol  
+52,914,700 
+Class D 
+14.99 % 
+Employees  
+1,505,475 
+Class C 
+4.26% 
+Public  
+263,339,439 
+Class D 
+70.5% 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 20 ---
+UV2479 
+ 
+ 
+-20-
+ 
+Exhibit 6 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Capital Market Conditions, April 5, 1999 
+ 
+Treasury Obligations
+US Yields
+Spanish Yields
+90-day bills
+4.38%
+2.77%
+1-year notes
+4.66%
+2.84%
+5-year notes
+5.05%
+3.47%
+10-year bonds
+5.18%
+4.24%
+30-year bonds
+5.62%
+5.14%
+Other Instruments
+Yield
+FED Discount Rate
+4.75%
+Commercial Paper 
+   60 days
+5.03%
+   90 days
+5.04%
+Certificates of Deposit
+   CD 3 months
+4.87%
+   CD 1 year
+5.05%
+LIBOR
+   Libor 3 months
+5%
+   Libor 6 months
+5.05%
+   Libor 12 months
+5.24%
+Bank Prime Rates
+   Argentina
+8.73%
+   United States
+7.75%
+Source: Bloomberg Financial Services
+Sovereign
+Date
+Long-Term Rating
+Argentina
+Apr-97
+BB
+Brazil
+Jan-99
+B+
+Chile
+Jul-95
+A-
+Colombia
+May-98
+BBB-
+Costa Rica
+Jul-97
+BB
+El Salvador
+Apr-99
+BB+
+Indonesia
+Mar-99
+CCC+
+Mexico
+Oct-98
+BB
+Peru
+Dec-97
+BB
+Russia
+Jan-99
+Default
+South Africa
+Mar-98
+BB+
+Spain
+Mar-99
+AA+
+United States
+Jun-89
+AAA
+Venezuela
+Aug-98
+B+
+Source: Standard&Poor's - Sovereign Ratings History, April 1999
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 21 ---
+UV2479 
+ 
+ 
+-21-
+ 
+Exhibit 7 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Distribution of Repsol Revenues before and after the Transaction 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Before  
+   After 
+ 
+ 
+ 
+Notes: “E&P” stands for Exploration and Production segment of activities. 
+“R&M-Chemicals” stands for the Refining, Marketing, and Chemicals segment. 
+ 
+Source: “Quantum Leap,” ABN AMRO Bank, September 1, 1999. 
+Change in Mix (Percentage of Sales)
+13%
+42%
+45%
+22%
+25%
+53%
+0%
+10%
+20%
+30%
+40%
+50%
+60%
+Gas
+E&P
+R&M - Chemicals
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 22 ---
+UV2479 
+ 
+ 
+-22-
+ 
+Exhibit 8 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Estimation of WACC for Repsol’s Acquisition of YPF 
+(suitable for valuing U.S. dollar cash flows) 
+ 
+ 
+Repsol in Spain
+YPF in Argentina
+Combined
+Combined
+Combined
+(stand-alone)
+(stand-alone)
+Repsol-YPF
+Repsol-YPF
+Repsol-YPF
+Debt Financing
+Mixed Financing
+Equity Financing
+Pre Tax Cost of Debt %
+3.9%
+6.0%
+9.0%
+8.2%
+7.0%
+Tax Rate %
+34%
+34%
+34%
+34%
+34%
+Post Tax Cost of Debt %
+2.6%
+4.0%
+5.9%
+5.4%
+4.6%
+Asset Beta
+0.57
+0.56
+0.56
+0.56
+0.56
+Beta in local market/re-levered beta
+0.8
+0.75
+0.96
+0.78
+0.68
+Risk Free Rate % for U.S. $ investment
+5.0%
+5.0%
+5.0%
+5.0%
+5.0%
+Country Beta versus U.S. Market
+1.15
+                        
+2.00
+                         
+1.59
+                       
+1.59
+                           
+1.59
+                         
+Adjustment to U.S. Risk-Free Rate for Country Risk
+1.0%
+3.0%
+2.0%
+2.0%
+2.0%
+Global Equity Market Risk Premium
+6.0%
+6.0%
+6.0%
+6.0%
+6.0%
+Cost of Equity without Country Risk Premium
+9.80%
+9.50%
+10.77%
+9.70%
+9.08%
+Cost of Equity with Country Risk Premium
+11.52%
+17.00%
+16.18%
+14.47%
+13.50%
+BV Debt/(BV Debt+MV Equity)
+38%
+34%
+51.6%
+36.9%
+23.7%
+MV Equity/(BV Debt+MV Equity)
+62%
+66%
+48.4%
+63.1%
+76.3%
+WACC with Country Risk Premium
+8.14%
+12.55%
+10.90%
+11.13%
+11.40%
+WACC without Country Risk Premium
+7.07%
+7.61%
+8.28%
+8.12%
+8.03%
+Market Value of Equity
+15,066
+                    
+15,807
+                     
+Weight Repsol and YPF Market Values
+49%
+51% 
+ 
+ 
+ 
+ 
+ 
+Repsol’s recently issued five-year euro-denominated bonds yielded 3.81%.1 The outlook was that Repsol bonds 
+would be priced to yield 3.9% for 1999–2003 if Repsol remained on a stand-alone basis. Spanish government bonds 
+were returning 5.2%; Repsol’s beta was 0.8 and the Spanish market risk premium over the United States was 1%.   
+ 
+WACC Calculation Methodology 
+The financial forecasts are given in U.S. dollars. Therefore, the appropriate WACC is a dollar-based estimate, but 
+reflecting the risks associated with doing business in Spain and Argentina. Estimating a WACC across borders must 
+account for differences in political risk (through the political risk premium (pi) added to the U.S. risk-free rate), and 
+equity market risk (through the use of a country beta that is multiplied by the beta in the local market.) Accordingly, 
+the general cross-border cost of equity model is an expanded version of the CAPM: 
+ 
+Source: Case writers’ analysis. 
+                                                          
+1 At the time, yields on U.S. dollar- and euro-denominated instruments were similar.  
+)]
+emium
+Pr
+Risk
+Market
+Equity
+(
+x
+x
+[
+Rf
+Ke
+Firm
+Country
+US
+
+
+
+
+
+
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 23 ---
+UV2479 
+ 
+ 
+-23-
+ 
+Exhibit 9 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Median Financial Ratios Associated with Long-term Debt Rating Categories 
+(estimated for 1996–1998) 
+ 
+ 
+ 
+AAA 
+AA 
+A 
+BBB 
+BB 
+B 
+EBIT interest coverage (x) 
+EBITDA interest coverage (X) 
+Funds flow/total debt (%) 
+Free operating cash flow/total debt (%) 
+Return on capital (%) 
+Operating income/sales (%) 
+Long-term debt/capital (%) 
+Total debt/capital (inc. STD) (%) 
+12.9 
+18.7 
+89.7 
+40.5 
+30.6 
+30.9 
+21.4 
+31.8 
+9.2 
+14.0 
+67.0 
+21.6 
+25.1 
+25.2 
+29.3 
+37.0 
+7.2 
+10.0 
+49.5 
+17.4 
+19.6 
+17.9 
+33.3 
+39.2 
+4.1 
+6.3 
+32.2 
+6.3 
+15.4 
+15.8 
+40.8 
+46.4 
+2.5 
+3.9 
+20.1 
+1.0 
+12.6 
+14.4 
+55.3 
+58.5 
+1.2 
+2.3 
+10.5 
+-4.0 
+9.2 
+11.2 
+68.6 
+71.4 
+ 
+ 
+Source: Standard & Poor’s Corporation, Corporate Ratings Criteria, 1999, 112. 
+ 
+ 
+ 
+ 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 24 ---
+UV2479 
+ 
+ 
+-24-
+ 
+Exhibit 10 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Analysis of Default Risk for the Year 2000 Associated 
+with the Three Financing Alternatives1 
+ 
+ 
+To: 
+Alfonso Cortina, Chief Executive Officer 
+From: Carmelo Lopez, Chief Financial Officer 
+ 
+In an effort to estimate the default risk of Repsol-YPF under the three financing alternatives, the finance 
+staff has prepared an estimate of the probability of not being able to meet interest payments. Specifically, 
+default was defined as EBIT falling below interest expense. The probability was estimated across the 
+three financing alternatives, and a range of possible cost saving synergies. We know that there are other 
+benefits from the merger and restructuring, but decided to ignore them for the sake of conservatism. The 
+assessed probabilities of default are given in the following table: 
+ 
+ 
+ 
+ 
+Methodology 
+ 
+The simulations essentially run a sensitivity analysis of the EBIT coverage ratios under different oil price 
+assumptions. We began by defining which business activities are exposed to oil price volatility. Two main 
+sources appear: Upstream and downstream operating income. For both, we considered a triangle 
+distribution of the oil prices based on the market’s expectations and historical experience: 
+ 
+Upstream operating income: this segment was calculated by taking the company’s output 
+prediction in barrels of oil, and subtracting the direct costs of this operation. 
+ 
+Downstream operating income: this segment has different subproducts that are exposed to 
+changes in oil prices in different ways. For the sake of simplicity, we took Repsol’s stand-alone 
+sensitivity to oil prices (since its income was mainly from downstream activities) and applied the 
+same figure to the combined enterprise downstream business 
+ 
+Sensitivity summary: we added or subtracted all non-oil-price-sensitive charges to the operating 
+income, and arrived at a Group EBIT. 
+                                                          
+1 Case writers’ analysis. 
+Sensitivity Analysis for Synergies:
+Debt
+Mix
+Equity
+Cost Savings in Millions
+Debt
+Mix
+Equity
+$50
+1.2608
+         
+1.6656
+    
+2.9564
+    
+$50
+24.05%
+8.68%
+1.21%
+$150
+1.2968
+         
+1.7131
+    
+3.0409
+    
+$150
+21.13%
+7.24%
+0.94%
+$250
+1.3328
+         
+1.7607
+    
+3.1253
+    
+$250
+18.43%
+5.99%
+0.72%
+$350
+1.3688
+         
+1.8083
+    
+3.2098
+    
+$350
+15.95%
+4.92%
+0.55% Base Case
+$450
+1.4048
+         
+1.8559
+    
+3.2943
+    
+$450
+13.70%
+4.01%
+0.41%
+$550
+1.4409
+         
+1.9035
+    
+3.3787
+    
+$550
+11.68%
+3.23%
+0.31%
+Interest Coverage
+Probability of Interest Coverage < 1
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 25 ---
+UV2479 
+ 
+ 
+-25-
+ 
+Exhibit 10 (continued) 
+ 
+Analysis of Default Risk under Three Financing Alternatives 
+ 
+Detailed Results for “Base Case” of Cost Saving Synergies of $350 Million 
+ 
+Running the simulation through 1,000 trials on a base case scenario of $350 million in cost-saving 
+synergies yields the graphs below, and these results for the coverage ratio: 
+ 
+ 
+All Debt 
+Mix of Debt and 
+Equity 
+All Equity 
+Minimum 
+0.550 
+0.727 
+1.291 
+Mean 
+1.368 
+1.808 
+3.210 
+Maximum 
+2.307 
+3.049 
+5.412 
+Probability of Default 
+15.95% 
+4.92% 
+0.55% 
+ 
+Graphs of “Base Case” Probability Distributions of Coverage Ratio 
+ 
+ 
+Probability distribution of 
+Repsol’s EBIT coverage ratio if 
+bid for YPF is financed entirely 
+by an issue of debt. 
+Probability distribution 
+of Repsol’s EBIT 
+coverage ratio if an issue 
+of equity finances bid for 
+YPF.
+ Distribution for Debt/B32
+PROBABILITY
+ 
+0.000
+0.020
+0.040
+0.060
+0.080
+0.100
+0.40
+0.60
+0.80
+1.00
+1.20
+1.40
+1.60
+1.80
+2.00
+2.20
+2.40
+ Distribution for Mix/C32
+PROBABILITY
+ 
+0.000
+0.023
+0.047
+0.070
+0.094
+0.117
+0.50
+1.00
+1.50
+2.00
+2.50
+3.00
+3.50
+ Distribution for Equity/D32
+PROBABILITY
+ 
+0.000
+0.019
+0.039
+0.058
+0.078
+0.097
+1.00 1.50 2.00 2.50 3.00 3.50 4.00 4.50 5.00 5.50
+Probability distribution of 
+Repsol’s EBIT coverage ratio if 
+bid for YPF is financed by a 
+blend of debt and equity. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 26 ---
+UV2479 
+ 
+ 
+-26-
+ 
+Exhibit 11 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Recent Stock Prices of Repsol and YPF (Bloomberg Financial Services) 
+(values in U.S. dollars) 
+ 
+Prices per Share for YPF and Repsol
+0
+5
+10
+15
+20
+25
+30
+35
+40
+YPF stock 
+Repsol stock 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 27 ---
+UV2479 
+ 
+ 
+-27-
+ 
+Exhibit 12 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Forecast of Free Cash Flows for Repsol, YPF, and the Combined Firm, Repsol-YPF 
+(values are in millions of U.S. dollars) 
+ 
+ 
+Assumptions:
+YPF
+Repsol
+Combined
+Terminal Value Growth Rate
+4.0%
+2.0%
+3.0%
+WACC
+12.5%
+8.1%
+10.6%
+Tax Rate
+34.0%
+34.0%
+34.0%
+Goodwill
+6,229
+              
+Return on Assets
+8%
+YPF Free Cash Flow
+1999E
+2000E
+2001E
+2002E
+2003E
+EBIT
+1,295
+           
+1,492
+              
+1,774
+                 
+2,046
+        
+2,291
+         
+Taxes
+440
+              
+507
+                 
+603
+                    
+696
+           
+779
+            
+Earnings after tax
+855
+              
+985
+                 
+1,171
+                 
+1,350
+        
+1,512
+         
++ Depreciation
+1,160
+           
+1,185
+              
+1,230
+                 
+1,250
+        
+1,310
+         
+- CAPEX
+(1,460)
+         
+(1,680)
+             
+(1,810)
+                
+(1,940)
+      
+(1,960)
+       
+- increase in WC
+(65)
+              
+(75)
+                  
+(89)
+                     
+(102)
+         
+(115)
+          
+Free Cash Flow
+490
+              
+415
+                 
+502
+                    
+558
+           
+748
+            
+Terminal Value
+9,093
+         
+Total Free Cash Flow
+490
+              
+415
+                 
+502
+                    
+558
+           
+9,840
+         
+Repsol Free Cash Flow
+1999E
+2000E
+2001E
+2002E
+2003E
+EBIT
+1,948
+           
+2,285
+              
+2,554
+                 
+2,754
+        
+2,889
+         
+Taxes
+662
+              
+777
+                 
+868
+                    
+936
+           
+982
+            
+Earnings after tax
+1,286
+           
+1,508
+              
+1,686
+                 
+1,818
+        
+1,907
+         
++ Depreciation
+1,121
+           
+1,205
+              
+1,269
+                 
+1,310
+        
+1,337
+         
+- CAPEX
+(2,140)
+         
+(2,098)
+             
+(1,653)
+                
+(1,417)
+      
+(1,539)
+       
+- increase in WC
+(97)
+              
+(114)
+                
+(128)
+                   
+(138)
+         
+(144)
+          
+Free Cash Flow
+169
+              
+501
+                 
+1,174
+                 
+1,573
+        
+1,560
+         
+Terminal Value
+25,917
+       
+Total Free Cash Flow
+169
+              
+501
+                 
+1,174
+                 
+1,573
+        
+27,478
+       
+Repsol-YPF Synergy Cash Flow Effects
+1999E
+2000E
+2001E
+2002E
+2003E
+Sales of Assets
+-
+              
+1,000
+              
+1,000
+                 
+500
+           
+-
+            
+Adjustment to EBIT after sale of assets
+-
+              
+(53)
+                  
+(106)
+                   
+(132)
+         
+(132)
+          
+Cost Savings after tax
+80
+                
+250
+                 
+350
+                    
+400
+           
+450
+            
+Revenue enhancement after costs and taxes
+7
+                  
+14
+                   
+14
+                      
+21
+             
+28
+              
+Reductions in capex less lost depreciation tax shields
+393
+              
+386
+                 
+380
+                    
+373
+           
+366
+            
+Goodwill tax shield
+106
+              
+106
+                 
+106
+                    
+106
+           
+106
+            
+ 
+ 
+Source: Case writers’ analysis. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 28 ---
+UV2479 
+ 
+ 
+-28-
+ 
+Exhibit 13 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Balance Sheet of the Combined Firm, Pro Forma the Acquisition under 
+the Three Financing Alternatives Assuming Purchase Accounting 
+(values in millions of U.S. dollars, except per-share amounts) 
+ 
+ 
+Amount to be Financed 
+13,438
+$               
+Gearings
+Pro-Forma 
+Pro-Forma 
+Pro-Forma 
+0
+(Book values)
+100% Debt
+100% Equity
+Mixed financing
+Financing Alternatives
+Percentage
+Total Debt
+22,838
+                
+9,400
+                 
+15,400
+                  
+Debt
+6,000
+$         
+45%
+Total Equity
+7,073
+                  
+20,511
+               
+14,511
+                  
+Equity
+7,438
+$         
+55%
+Total Capital
+29,911
+                
+29,911
+               
+29,911
+                  
+D/E
+323%
+46%
+106%
+Assumed Price per Share
+$20.41
+D/C
+76.4%
+31.4%
+51.5%
+E/C
+23.6%
+68.6%
+48.5%
+Option chosen
+Mixed financing
+Balance Sheet Repsol-YPF
+Repsol
+YPF
+Adjustments
+Pro-Forma 
+Pro-Forma 
+Pro-Forma 
+100% Debt
+100% Equity
+Mixed financing
+Assets
+Cash
+148
+                       
+70
+               
+218
+                       
+218
+                     
+218
+                        
+Accounts Receivable
+3,462
+                    
+1,177
+          
+4,639
+                    
+4,639
+                  
+4,639
+                     
+Inventory
+2,337
+                    
+308
+             
+2,645
+                    
+2,645
+                  
+2,645
+                     
+Total Current Assets
+5,947
+                    
+1,555
+          
+7,502
+                    
+7,502
+                  
+7,502
+                     
+Goodwill / Asset Revaluation*
+6,229
+                 
+6,229
+                    
+6,229
+                  
+6,229
+                     
+Total Non-current Assets
+14,940
+                  
+11,591
+        
+26,531
+                  
+26,531
+                
+26,531
+                   
+Total Assets
+20,887
+                 
+13,146
+      
+40,262
+                
+40,262
+               
+40,262
+                  
+Liabilities
+Accounts Payable
+1,146
+                    
+788
+             
+1,934
+                    
+1,934
+                  
+1,934
+                     
+Loans
+2,798
+                    
+1,252
+          
+4,050
+                    
+4,050
+                  
+4,050
+                     
+Other
+1,046
+                    
+241
+             
+1,287
+                    
+1,287
+                  
+1,287
+                     
+Taxes Payable
+1,801
+                    
+141
+             
+1,942
+                    
+1,942
+                  
+1,942
+                     
+Total Current Liabilities
+6,791
+                    
+2,422
+          
+9,213
+                    
+9,213
+                  
+9,213
+                     
+Long Term Notes and Accounts Payable
+56
+                         
+53
+               
+109
+                       
+109
+                     
+109
+                        
+Loans
+2,663
+                    
+2,578
+          
+5,241
+                    
+5,241
+                  
+5,241
+                     
+Other
+2,533
+                    
+733
+             
+3,266
+                    
+3,266
+                  
+3,266
+                     
+New Debt from Acquisition
+6,000
+                 
+13,438
+                  
+-
+                      
+6,000
+                     
+Total Non-Current Liabilities
+5,252
+                    
+3,364
+          
+22,054
+                  
+8,616
+                  
+14,616
+                   
+Total Liabilities
+12,043
+                 
+5,786
+        
+31,267
+                
+17,829
+               
+23,829
+                  
+Minority Interest
+996
+                       
+151
+             
+1,147
+                    
+1,147
+                  
+1,147
+                     
+Preferred Shares
+775
+                       
+775
+                       
+775
+                     
+775
+                        
+New Shares Issued
+364
+                    
+-
+                        
+13,438
+                
+364
+                        
+New Shares Premium Account
+7,074
+                 
+-
+                      
+7,074
+                     
+Shareholders' equity
+7,073
+                    
+7,209
+          
+7,073
+                    
+20,511
+                
+14,511
+                   
+Total Liabilities&Shareholders' equity
+20,887
+                 
+13,146
+      
+40,262
+                
+40,262
+               
+40,262
+                  
+ 
+ 
+ 
+ 
+Source: Case writers’ analysis. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 29 ---
+UV2479 
+ 
+ 
+-29-
+ 
+Exhibit 14 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Analysis of Earnings per Share Dilution/Accretion 
+ 
+ 
+Pro-Forma Earnings Repsol-YPF
+1999E
+2000E
+2001E
+2002E
+2003E
+Repsol Operating Income (EBIT)
+1,948
+            
+2,285
+             
+2,554
+              
+2,754
+              
+2,989
+                
+YPF Operating Income (EBIT)
+1,295
+            
+1,492
+             
+1,774
+              
+2,046
+              
+2,391
+                
+Op. Income before goodwill and amortization
+3,243
+            
+3,777
+             
+4,328
+              
+4,800
+              
+5,380
+                
+Existing Goodwill amortization
+(40)
+                
+(40)
+                
+(40)
+                 
+(40)
+                  
+(40)
+                    
+New Depreciation of Assets Written-up
+(69)
+                
+(69)
+                
+(69)
+                 
+(69)
+                  
+(69)
+                    
+New Goodwill Amortization over 20 years
+(311)
+              
+(311)
+              
+(311)
+               
+(311)
+                
+(311)
+                  
+Existing Net Financial Expense
+(684)
+              
+(713)
+              
+(652)
+               
+(623)
+                
+(590)
+                  
+New Financial Expense
+9.00%
+(257)
+              
+(385)
+              
+(228)
+               
+(81)
+                  
+56
+                     
+Total Interest Expense
+(941)
+              
+(1,098)
+           
+(880)
+               
+(704)
+                
+(534)
+                  
+Other Expense (Income)
+(15)
+                
+(18)
+                
+(35)
+                 
+(40)
+                  
+(50)
+                    
+Associates Income
+25
+                 
+45
+                  
+50
+                   
+55
+                   
+60
+                     
+Pre-Tax Income
+1,892
+            
+2,286
+             
+3,043
+              
+3,691
+              
+4,435
+                
+Taxes
+34%
+(643)
+              
+(777)
+              
+(1,034)
+            
+(1,255)
+             
+(1,508)
+               
+Minorities
+(178)
+              
+(193)
+              
+(212)
+               
+(233)
+                
+(256)
+                  
+Reported Net Income
+1,071
+          
+1,315
+           
+1,796
+            
+2,203
+              
+2,671
+               
+Cost savings after tax 
+80
+                 
+250
+                
+350
+                 
+400
+                 
+450
+                   
+Revenue Enhancement
+50
+                 
+100
+                
+100
+                 
+150
+                 
+200
+                   
+Reported Net Income with Synergies
+1,201
+          
+1,565
+           
+2,146
+            
+2,603
+              
+3,121
+               
+Number of Shares Original
+900
+               
+900
+                
+900
+                 
+900
+                 
+900
+                   
+New Shares
+364
+               
+364
+                
+364
+                 
+364
+                 
+364
+                   
+Total Shares
+1,264
+            
+1,264
+             
+1,264
+              
+1,264
+              
+1,264
+                
+Repsol Original EPS
+1.23
+1.45
+1.71
+1.88
+2.1
+New Repsol-YPF EPS excluding synergies
+0.85
+              
+1.04
+               
+1.42
+                
+1.74
+                
+2.11
+                  
+New Repsol-YPF EPS including synergies
+0.95
+              
+1.24
+               
+1.70
+                
+2.06
+                
+2.47
+                  
+Dilution (including synergies)
+-29.5%
+-17.1%
+-0.8%
+8.7%
+14.9%
+Debt Repayment
+Net Income with Synergies
+1,201
+            
+1,565
+             
+2,146
+              
+2,603
+              
+3,121
+                
+Depreciation
+2,371
+            
+2,525
+             
+2,684
+              
+2,843
+              
+2,979
+                
+Goodwill Amortization
+351
+               
+351
+                
+351
+                 
+351
+                 
+351
+                   
+Equity Income
+(25)
+                
+(45)
+                
+(50)
+                 
+(55)
+                  
+(60)
+                    
+Minorities
+178
+               
+193
+                
+212
+                 
+233
+                 
+256
+                   
+Operating Cash Flow
+4,076
+          
+4,590
+           
+5,344
+            
+5,975
+              
+6,648
+               
+Dividends
+45%
+(540)
+              
+(704)
+              
+(966)
+               
+(1,171)
+             
+(1,405)
+               
+Preferred Dividends
+7.5%
+(90)
+                
+(117)
+              
+(161)
+               
+(195)
+                
+(234)
+                  
+Capex
+(3,549)
+           
+(3,743)
+           
+(3,872)
+            
+(3,872)
+             
+(3,892)
+               
+Capex savings
+400
+               
+400
+                
+400
+                 
+400
+                 
+400
+                   
+Capex after savings
+(3,149)
+           
+(3,343)
+           
+(3,472)
+            
+(3,472)
+             
+(3,492)
+               
+Cash from Disposals
+-
+                
+1,000
+             
+1,000
+              
+500
+                 
+-
+                    
+Financing Cash Flows
+(3,779)
+           
+(3,165)
+           
+(3,599)
+            
+(4,339)
+             
+(5,131)
+               
+Cash Available for Debt Repayment
+297
+             
+1,425
+           
+1,745
+            
+1,637
+              
+1,517
+               
+Debt Outstanding
+6,000
+            
+5,703
+             
+4,278
+              
+2,533
+              
+897
+                   
+Debt Repayment
+297
+               
+1,425
+             
+1,745
+              
+1,637
+              
+1,517
+                
+Balance
+6,000
+        
+5,703
+            
+4,278
+             
+2,533
+              
+897
+                 
+(621)
+                  
+ 
+ 
+Source: Case writers’ analysis. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 30 ---
+UV2479 
+ 
+ 
+-30-
+ 
+Exhibit 15 
+STRUCTURING REPSOL’S ACQUISITION OF YPF S.A. (A) 
+Financial Comparison of Repsol (Stand-Alone) with Other Major Integrated Oil Companies 
+ 
+ 
+ 
+ 
+Valuation Ratios
+Beta
+0.8
+0.85
+0.81
+0.57
+0.94
+0.32
+NA
+NA
+0.84
+1.00
+Price to Book.
+3.65
+3.34
+3.52
+3.32
+2.61
+2.61
+4.78
+4.59
+3.51
+1.95
+Price to Cash Flow
+29.9
+14.3
+19.16
+15.72
+6.75
+13.38
+23.17
+18.9
+9.13
+6.1
+Price to Earnings 1999
+NA
+21.8
+26.2
+31.3
+15.2
+30.6
+30.9
+27.9
+24.0
+18.6
+Market Capitalization (billion)
+NA
+30.48
+67.09
+62.44
+48.98
+29.52
+166.3
+270.1
+34.96
+16.27
+Growth rates %
+Sales - 5 Yr. Growth 
+8.49%
+3.33%
+-0.3%
+-3.8%
+0.8%
+-1.4%
+NM
+NM
+0.2%
+na
+EPS - 5 Yr. Growth
+10%
+9.13%
+-40.0%
+1.0%
+42.9%
+-14.2%
+NM
+NM
+37.0%
+na
+CAPEX - 5 Yr. Growth
+20.68%
+10.19%
+9.0%
+3.2%
+0.3%
+5.9%
+NM
+NM
+-5.7%
+na
+Financial Strength
+Current ratio
+1.11
+1.37
+0.88
+0.75
+1.02
+1.15
+0.95
+0.77
+1.11
+0.87
+Total Debt to Equity
+0.59
+0.44
+0.29
+0.48
+0.59
+0.61
+0.33
+0.29
+0.53
+0.61
+Interest Coverage
+10.05
+NM
+4.6
+4.63
+NM
+2.98
+6.92
+17.39
+4.32
+na
+Profitability Ratios (%)
+EBITD Margin
+15.6%
+11.1%
+14.6%
+16.3%
+27.9%
+9.3%
+18.4%
+11.0%
+16.1%
+7.4%
+Operating Margin
+4.3%
+6.1%
+6.0%
+8.5%
+13.1%
+3.0%
+10.7%
+5.7%
+4.5%
+8.7%
+Net Profit Margin
+2.9%
+3.8%
+2.5%
+3.2%
+8.5%
+2.0%
+4.9%
+4.1%
+1.9%
+4.6%
+Management Effectiveness 
+RONA  - 5 Yr. Average
+4.8
+4.03
+5.4
+5.62
+5.74
+5.18
+NA
+NA
+1.85
+5.15
+        
+ROE - 5 Yr. Average
+10.49
+7.95
+10.29
+12.62
+20.49
+13.57
+NA
+NA
+4.11
+14.50
+      
+Source: Market Guide
+BT Alex Brown forecasts, May 1999.
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.

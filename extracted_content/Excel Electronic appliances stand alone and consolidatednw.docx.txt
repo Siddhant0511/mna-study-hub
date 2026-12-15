@@ -1,0 +1,17 @@
+Excel Electronics (Home appliances) – Stand alone and Consolidated
+
+A home appliance which is also operating in various businesses need to be valued by a prospective investor. The structure of the company, various investments are as follows:
+
+Excel home appliances are into manufacturing of A/Cs, Refrigerators and Washing Machines. The parent company has 100% investment in the manufacturing of the above products. Excel has a debt of Rs.500 Crore. O/S Shares are 100 Crore.
+
+It also has 51% investment in ABC Compressors Ltd, (backward integration), 49% investment in an associate which is into the retail business of appliances (forward integration), 51% JV in plastic moulding components and a 100% equity investment in an SPV (Solar power).
+
+The first-year revenue of Excel business in the A/C, Refg and WM is 25000 crores. This is expected to grow by 25% for the remaining 3 years, followed by 20%, 15% and 10% for 5,6,7 years respectively. EBIT Margin is expected to 11% of revenues for the first 4 years, followed by 12% for the remaining years. The effective tax rate of the company is 25%.
+
+Revenue to yearly capex is 35 for the first 4 years and 40 for the remaining 3 years. Yearly capex/Yearly depreciation is 2.5 for the first 4 years and 1.5 for the remaining 3 years. Incremental working capital is 6% of yearly revenue for all the years.
+
+Excel stand alone business beta is 0.75. It has a debt of 5% with a pretax cost of debt of 10%. The risk-free rate (10-year bonds) 6.72% and risk premium is 7%.  It has a debt of about 3% and 97% equity.
+
+The long run WACC is assumed to be 10%.
+
+The enterprise value of subsidiary is expected to be Rs. 5000 Crore with a debt of Rs.1500 Crores. The EV of associate is Rs. 2800 crore and a debt of Rs. 800 crores. The JV EV is Rs. 2400 Crore with a debt of Rs.400 Crore. The SPV EV is Rs. 3000 crores and a debt of Rs.2100 crores.

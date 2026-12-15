@@ -1,0 +1,77 @@
+Valuing an Investment and Structuring the Deal – Investment/Acquisition by Venture Capital
+
+Full Investment
+
+FUTURA.COM started the business last year with an initial investment of $1 million and now needs an additional $2 million to finance the expansion of its already profitable operations. To raise the funds the entrepreneur approaches LNG Partners. FUTURA is expected to have $3 million in interest bearing debt in five years. Cash in hand at the end of five years $300,000.
+
+LNG believes the opportunity is good and is willing to provide the $2 million that FUTURA.COM needs in exchange for a share of company’s common equity. LNGs hoped for rate of return is 50% per year. LNG is having a five-year investment horizon and receives no cash distribution until the end of this period.
+
+VCs typically calculate an estimate of the enterprise value of the firm on the harvest date by forecasting both the firm’s ability to produce before-tax cash flows from operations or EBITDA and the appropriate multiple of EBITDA for valuing the firms.
+
+E.g FUTURA’S owners forecast is an EBITDA of $6 million and if the VC is convinced by the same, VC uses an EBITDA multiple of say, five times. ($30 million)
+
+How much stock will the entrepreneur have to give up in the process of acquiring the needed funds?
+
+Compute the Post-Money and Pre-Money Investment Value of the Firm’s Equity.
+
+Full Investment
+
+The amount LNG should receive at the end of five years:
+
+$2,000,000 (1+0.50)^5	= $15,187,500
+
+Two variables will determine whether the investor will actually receive the amount in five years.
+
+The total value of the firm as per the calculation of the investor
+
+The fraction of that value that belongs to the investor.
+
+Equity Value = Enterprise Value – Interest Bearing Debt + Cash
+
+Or
+
+Equity Value = Enterprise Value – Net Debt (Net Debt = Int. Bearing Debt –Cash)
+
+Equity Value 	= 	$30,000,000 - $2,700,000 = $27,300,000
+
+($2,700,000 = $3000,000-$300,000)
+
+Ownership Interests
+
+Value of stockholder equity in five years	= $27,300,000
+
+VC’s ownership %:
+
+VC’s Required Equity Value/Estimated Equity Value of the Firm
+
+$15,187,500/$27,300,000 = 56%
+
+Under this deal structure, the founder will own the remaining 44% of the common stock which would entitle him to shares worth $12,112,500 in five years.
+
+Post-Money Investment Value of the Firm’s Equity = $2,000,000/0.56 = $3,571,428
+
+Pre-Money Investment Value of the Firm’s Equity = $3,571,428-$2,000,000= $1,571,428
+
+Negotiating points
+
+Factors which influence the stake
+
+The amount of investment - $2,000,000 – Full investment now vs stage financing
+
+The forecasted EBITDA – 6 million – possibility of increasing
+
+Valuation – Increasing the EBITDA has a better chance of increasing valuation
+
+Investment horizon – Negotiate with the VC for a extended period for exit
+
+Expected rate of return of VC – 50% or can it be reduced
+
+Can I raise investment through a different financial instrument E.g Convertible Preference shares
+
+
+TABLE:
+ |  | 
+ |  | 
+ |  | 
+ |  | 
+ |  | 

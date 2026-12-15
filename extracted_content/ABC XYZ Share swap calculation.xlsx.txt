@@ -1,0 +1,36 @@
+=== SHEET: Share swap ABC acq XYZ ===
+Row 1: ABC - XYZ Share swap 								
+Row 3: Particulars	ABC – Acquirer	XYZ – Target						
+Row 4: Revenue	1282	643						
+Row 5: EBITDA	[=B4*0.25 => 320.5]	[=C4*0.3 => 192.9]						
+Row 6: Depreciation	50	25						
+Row 7: EBIT	[=B5-B6 => 270.5]	[=C5-C6 => 167.9]						
+Row 8: CAPEX	100	70						
+Row 9: W Cap	80	40						
+Row 10: Tax rate	0.25	0.25						
+Row 11: Debt	300	100						
+Row 12: Cash	50	20						
+Row 13: Shares outstanding	100	50						
+Row 15: FCFF	[=B7*(1-B10)+B6-B8-B9 => 72.875]	[=C7*(1-C10)+C6-C8-C9 => 40.92500000000001]						
+Row 16: TG	0.03	0.03						
+Row 17: TV	[=B15*(1+B16)/(B41-B16) => 1502.4269415532424]	[=C15*(1+C16)/(C41-C16) => 702.5458333333336]						
+Row 18: Eq value	[=B17-B11+B12 => 1252.4269415532424]	[=C17-C11+C12 => 622.5458333333336]						
+Row 19: Int value per share	[=B18/B13 => 12.524269415532423]	[=C18/C13 => 12.450916666666672]						
+Row 21: Share swap	[=C19/B19 => 0.9941431514739869]							
+Row 22: ABC issue of shares	[=B21*C13 => 49.70715757369935]							
+Row 23: Total shares post merger	[=B22+B13 => 149.70715757369936]							
+Row 24: ABC shareholders %	[=B13/B23 => 0.6679707344705345]							
+Row 25: XYZ shareholders %	[=B22/B23 => 0.33202926552946543]							
+Row 27: EV of comb company	[=B17+C17 => 2204.972774886576]							
+Row 28: Eq value of comb company	[=B27-B11-C11+B12+C12 => 1874.9727748865762]							
+Row 30: Share price after merger	[=B28/B23 => 12.524269415532423]							
+Row 31: No value created								
+Row 33: 	ABC	XYZ						
+Row 34: Rf	0.04	0.04						
+Row 35: Beta	0.9	1.1						
+Row 36: Rm-Rf	0.05	0.05						
+Row 37: Kd	0.0766	0.0825						
+Row 38: Debt	0.6	0.4						
+Row 39: Equity	[=1-B38 => 0.4]	[=1-C38 => 0.6]						
+Row 40: KE	[=B34+(B35*B36) => 0.085]	[=C34+(C35*C36) => 0.095]						
+Row 41: WACC	[=(B38*B37)+(B39*B40) => 0.07996]	[=(C38*C37)+(C39*C40) => 0.09]						

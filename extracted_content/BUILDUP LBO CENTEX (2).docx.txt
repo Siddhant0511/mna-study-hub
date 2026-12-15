@@ -1,0 +1,19 @@
+BUILDUP LBO
+
+The second stage of LBO involves the acquisition of one or more “add on” investments. In this Buildup LBO, the target company Centex differs from the platform-company acquisition in two important respects. First, it is a much smaller company, with annual EBITDA of only $12 million in the current year. Centex can be purchased at three times its current level of EBITDA.
+
+Acquisition Details for Centex Power Pak Systems ($ Millions)
+
+Current Year EBITDA		$12	Growth Rate in EBITDA	10%
+
+Corporate Tax Rate			35%
+
+LBO Capital Structure
+
+Debt/Assets				100% 	Interest Cost (Planning Period)	14%
+
+EBITDA Acquisition Multiple	3 	Times Planning Period	       5 Years
+
+Annual Capex				$10.00
+
+Depreciation Expense	(Year 0)	$3.00; increases by 1 every year

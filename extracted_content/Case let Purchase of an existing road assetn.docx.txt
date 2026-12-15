@@ -1,0 +1,47 @@
+Purchase of an existing Road Project
+
+LMS Partners (a PE firm), have identified a road project (initiated by the local government and currently owned by a private sector enterprise) and was interested in investing in it, considering the short – medium remaining period for the project, more in line with the LMS’ investment horizon.
+
+It had won a competitive bidding, based on a contractual obligation that, it will enter into an EPC contract with an infrastructure provider, so that its role is restricted to being a financial investor. The project is BOT contract in its original form with the respective government. LMS has the right to the toll/revenue for the life of the project.
+
+It had excellent track record of investing in short express way projects. LMS had done the risk assessment analysis with the help of an independent third party. This road was expected to reduce travel time between two emerging commercial cities in the country by about one hour.
+
+After evaluating all the possibilities, LMS went ahead and signed the agreement to buy the road asset from the existing operator.
+
+Following are the financials (Investment and the operational cash flows) of the project for the next 9 years. (Negative represents cash outflow or Investment).
+
+Million
+
+Year   		 	 0
+
+Investment cash flow/ -3000
+
+Revenue for the first year (year 2) is expected to be 900 million. This is expected to grow at 15% for the years (3 -7) followed by 10% for the remaining years.
+
+The project is expected to have a terminal value which is equal to 30% of the sum of the total investment.
+
+The estimates of costs as per the firm are as follows:
+
+Maintenance cost: 20 percent of revenue for the first 2 years and 26% of revenue for the remaining 3 years and 28% of revenue for the remaining years.
+
+Other expenses: 15 percent of revenue for the first two years and 12% of revenue for the remaining years.
+
+Depreciation: 10% of revenues
+
+The tax rate for the project is 25 percent.
+
+Assume that the project uses a debt financing of 70% and an equity financing of 30%. The debt is a combination of bank loan and bond issue. Following is the information:
+
+Amortised Debt				- 70% - 8 year @ 14%
+
+Equity investment by Sponsor PE	- 30%
+
+Both investment happens in year 0.
+
+Identify the Project IRR and Equity IRR of LMS’ investment.
+
+LMS is investing in the above project as part of a sector agnostic fund, with an overall return expectation of 27%, wherein the weighted average of all the other investments (80%) is expected to generate 29% overall return. Is this a good investment?
+
+Cite the advantages and disadvantages.
+
+According to you, are there any terms of engagement LMS should be considering while investing in this project?  (terms with the local government)

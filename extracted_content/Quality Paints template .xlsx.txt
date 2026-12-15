@@ -1,0 +1,25 @@
+=== SHEET: Comments ===
+Row 1: QUALITY PAINTS FINANCIALS						
+Row 2: 	2015	2016	2017	2018	2019	
+Row 3: Income Statement Summary						
+Row 4: Net sales	1150	1320	1520	1778	2098	
+Row 5: COGS	739	855	1006	1211	1436	
+Row 6: SG&A	246	250	256	265	285	
+Row 7: Profit before interest and tax	165	215	258	302	[=F9+F8 => 377]	
+Row 8: Interest	20	25	58	69	83	
+Row 9: Profit before tax	145	190	200	233	294	
+Row 10: Tax	44	55	58	70	85	
+Row 11: Profit after tax	101	135	142	163	209	
+Row 12: Dividends	37	64	70	82	117	
+Row 13: Retained earnings	[=B11-B12 => 64]	71	72	81	92	
+Row 15: Balance Sheet Summary						
+Row 16: Equity capital 	320	320	320	320	320	
+Row 17: Reserves and surplus	600	671	743	824	916	
+Row 18: Equity capital/Networth	[=B16+B17 => 920]	[=C16+C17 => 991]	[=D16+D17 => 1063]	[=E16+E17 => 1144]	[=F16+F17 => 1236]	
+Row 19: Loan funds	200	245	570	590	715	
+Row 20: Capital employed	[=B18+B19 => 1120]	[=C18+C19 => 1236]	[=D18+D19 => 1633]	[=E18+E19 => 1734]	[=F18+F19 => 1951]	
+Row 21: Net fixed assets	728	863	870	908	949	
+Row 22: Investments	100	105	222	245	370	
+Row 23: Net current assets	292	268	541	581	632	
+Row 24: Total assets	[=B21+B22+B23 => 1120]	[=C21+C22+C23 => 1236]	[=D21+D22+D23 => 1633]	[=E21+E22+E23 => 1734]	[=F21+F22+F23 => 1951]	
+Row 25: Market price per share (year-end)	52	80	72	61	50	

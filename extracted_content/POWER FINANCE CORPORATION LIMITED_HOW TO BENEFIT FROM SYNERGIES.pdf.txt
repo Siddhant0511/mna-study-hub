@@ -1,0 +1,1871 @@
+--- PAGE 1 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+i1v2e5y5pubs 
+    W20195  
+POWER FINANCE CORPORATION LIMITED: HOW TO BENEFIT FROM 
+SYNERGIES1 
+Shikha Bhatia and Sanjay Dhamija wrote this case solely to provide material for class discussion. The authors do not intend to illustrate 
+either effective or ineffective handling of a managerial situation. The authors may have disguised certain names and other identifying 
+information to protect confidentiality. 
+This publication may not be transmitted, photocopied, digitized, or otherwise reproduced in any form or by any means without the 
+permission of the copyright holder. Reproduction of this material is not covered under authorization by any reproduction rights 
+organization. To order copies or request permission to reproduce materials, contact Ivey Publishing, Ivey Business School, Western 
+University, London, Ontario, Canada, N6G 0N1; (t) 519.661.3208; (e) cases@ivey.ca; www.iveycases.com. Our goal is to publish 
+materials of the highest quality; submit any errata to publishcases@ivey.ca. 
+Copyright © 2020, Ivey Business School Foundation 
+Version: 2020-03-24 
+Rajeev Sharma, the chairman and managing director of Power Finance Corporation Limited (PFC), was 
+optimistic about completing a merger with REC Limited (REC) within the next financial year (FY) after 
+acquiring a majority stake from the Government of India in an all-cash deal. “We are hopeful about [the] 
+merger of the two firms (PFC and REC) during 2019–20,” he said.2 PFC acquired a majority stake in REC, 
+along with management control, thereby allowing for the consolidation of two public sector companies in 
+the financing of power sector projects. The synergies between the two public sector financiers were 
+expected to create value for the shareholders of both companies. However, the decision to merge needed 
+closer examination. “There are synergies between PFC and REC as both firms work in the same segment. 
+A consultant has been appointed to examine the pros and cons of the merger,” said Sharma.3 
+PFC 
+PFC was incorporated in 1986 under the administrative control of the Ministry of Power of the Government 
+of India. It was a leading power sector public financial institution and the largest non-banking financial 
+company (by net worth), which supported the Indian power sector by providing funds and non-fund-based 
+services.4 The Government of India was the major shareholder in PFC (owning 61.48 per cent of shares as 
+of December 31, 2018). PFC was conferred the title of Navratna Central Public Sector Enterprise (CPSE)5 
+in June 2007, and in July 2010, the Reserve Bank of India classified it as an Infrastructure Finance 
+Company. 6 The company’s clients included electricity boards; state, private, and joint sector power utilities; 
+and power equipment manufacturers, which were involved in all aspects of power generation, transmission, 
+and distribution, as well as related activities in the power sector in India.7 
+PFC was a consistently profit-making and dividend-paying company that controlled around 20 per cent of 
+the market share. It was designated as a nodal agency for the development of the Indian government’s Ultra 
+Mega Power Projects, Integrated Power Development Scheme, and Bid Process Coordinator for 
+Independent Transmission Projects.8 The company was headquartered in New Delhi and had regional 
+offices in two other Indian cities, Mumbai and Chennai.9 PFC was a lean and professionally managed 
+organization with 498 employees, of which women represented 20.28 per cent as of March 31, 2018.10 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 2 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 2 
+9B20N010 
+For FY 2018,11 PFC reported a profit after tax of INR58.55 billion,12 with assets of INR2,925.63 billion 
+(see Exhibit 1). It was the eighth highest profit-making CPSE according to the Department of Public 
+Enterprises Survey for FY 2018.13 In FY 2018, PFC majorly disbursed loans for power generation projects, 
+which accounted for 61 per cent of its total disbursements; transmission and distribution projects accounted 
+for 16 per cent. As of December 31, 2018, PFC’s reported capital adequacy was 18.95 per cent (Tier 1: 
+15.95 per cent and Tier 2: 3 per cent), and its gross loan assets stood at INR2,981.28 billion, out of which 
+government-owned projects accounted for 82.67 per cent (INR2,464.65 billion). There was no stress on the 
+government assets, and of the remaining 17.33 per cent (INR516.63 billion) of loan assets in the private 
+sector, 54.65 per cent were reported to be under stress (INR282.36 billion).14 Of the total loan assets, 71 
+per cent constituted generation projects, and 27 per cent comprised loans given for transmission and 
+distribution (see Exhibit 2). 
+PFC had a well-diversified funding mix and could mobilize its funds at cost-effective rates because its bonds 
+enjoyed the highest credit rating in the Indian market and were rated on par with the Indian sovereign rating 
+in international markets (see Exhibit 3). It raised significant funds from the issue of long-term bonds, tax-free 
+bonds, infrastructure bonds, foreign currency loans, bank loans, and commercial paper (see Exhibit 4). PFC 
+became an issuer of 54EC capital gains tax exemption bonds starting in FY 2017. As investors in these bonds 
+were allowed exemption from the capital gains tax, it allowed PFC to bring down the cost of funds.15 
+REC 
+REC (formerly Rural Electrification Corporation Limited) was founded in 1969 with the aim of building 
+infrastructure for rural electrification; it was later allowed to finance all power segments in India. The 
+Government of India was the major shareholder in REC (owning 52.63 per cent of shares as of December 
+31, 2018). Like PFC, REC was a Navratna CPSE under the administrative control of the Ministry of Power 
+and was featured as one of the top ten profit-making CPSEs of the Indian government.16 REC provided 
+funding for all aspects of power generation, transmission, and distribution, and other system improvement 
+schemes and initiatives of the Government of India. Its clients were central and state power utilities, private 
+sector project developers, and state governments. REC was the nodal agency for implementing the Indian 
+government’s important rural electrification schemes.17 Its corporate office was located in New Delhi, with 
+offices in 25 national locations across India, and as of March 31, 2018, the company’s total workforce 
+included 528 employees.18 
+In FY 2018, REC reported a profit after tax of INR46.47 billion, with assets of INR2,464.84 billion (Exhibit 
+1). As of December 31, 2018, REC’s capital adequacy was 16.84 per cent (Tier 1: 14.62 per cent and Tier 
+2: 2.22 per cent), and its gross loans were INR2,691.7 billion. Of these gross loans, 80.34 per cent 
+(INR2,162.59 billion) were for government-owned projects, 7.35 per cent (INR197.92 billion) were for 
+joint projects, and the remaining 12.30 per cent (INR331.19 billion) were for private projects.19 Distribution 
+and transmission projects accounted for 50 per cent of the total loan assets, and in FY 2018, disbursements 
+were 60 per cent for these projects (see Exhibit 2). 
+Like PFC, REC bonds enjoyed the highest credit rating in the Indian market and were rated on par with the 
+Indian sovereign rating in international markets (see Exhibit 3). In fact, its bonds enjoyed benchmark status 
+in the corporate debt market and served as a yardstick for pricing other papers, allowing it to raise funds at 
+a low cost20 (e.g., its cost of funds was 7.20 per cent for the first three quarters of FY 2019). REC had a 
+diversified borrowing profile and raised 30 per cent of its funds from secured bonds (see Exhibit 4). Almost 
+12 per cent of borrowings were from low-cost 54EC bonds, and it was one of the three issuers allowed in 
+India to issue these bonds.21 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 3 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 3 
+9B20N010 
+THE DEAL 
+With the aim of consolidating public sector undertakings, the Government of India proposed the integration 
+of PFC and REC. After discussions with the power ministry and the two companies, it was decided on 
+December 5, 2018, that PFC would acquire a 52.63 per cent stake in REC along with management control.22 
+The deal was formalized with in-principal approval by the Cabinet Committee on Economic Affairs on 
+December 6, 2018. The deal was expected to provide around INR140 billion in cash proceeds to the 
+government. The acquisition was aimed at achieving the integration of two power financing businesses and 
+was in line with the government’s plan to consolidate large government-owned companies based on 
+common factors and functions.23 “The acquisition of REC by PFC has presented PFC with a significant 
+inorganic growth opportunity, whereby on a consolidated basis, PFC’s asset book, income, profit, etc. 
+would be almost doubled,” said Sharma.24 The deal was expected to allow PFC to leverage REC’s wide 
+geographic presence, as PFC’s offices were restricted to three cities, whereas REC had a presence in 21 
+states of the country. The deal was expected to enable the two companies to raise funds at better rates 
+internationally, which they had earlier used to compete for.25 
+The combined entity was to become almost double the size of either of the original ones and would become 
+the biggest government-owned non-banking finance company and the second-largest government-owned 
+financial player in India, based on current market capitalization.26 The deal was expected to create public 
+value, with increased efficiencies in lending processes and policies allowing them to offer better loan 
+products to the power sector and resolve stressed assets in a better and coordinated manner. REC was known 
+for its decentralized outreach, while PFC commanded professional project finance expertise. The 
+convergence of two companies with different core competencies was expected to benefit both.27 Per one 
+REC official, the combined entity was expected to have a bottom line of around INR100 billion and grow 
+by two times, making its market capitalization reach around INR1 trillion within three to four years’ time.28 
+On March 20, 2019, PFC signed a share purchase agreement to acquire 1.0394 billion equity shares of REC, 
+with a face value of INR10 each from the Government of India, which constituted 52.63 per cent of the 
+paid-up capital of REC. The acquisition price was finalized at INR139.5 per share, while the closing prices 
+for PFC and REC were INR120.45 and INR148.40, respectively, on March 19, 2019 (see Exhibit 5). PFC 
+completed the transaction on March 28, 2019, by paying INR145 billion, and it became the holding 
+company. PFC funded 70 per cent of the deal through internal cash flows and the rest through debt.29 
+CONCERNS 
+It was speculated that the real motive behind the deal was to raise money for the government’s 
+disinvestment target. The Government of India had an ambitious disinvestment target of raising INR800 
+billion in the FY ending March 31, 2019. Through the deal, the government sold its stake to another 
+government entity for cash consideration and counted the proceeds toward its disinvestment target.30 In FY 
+2018, in a similar deal, state-owned oil explorer Oil and Natural Gas Corporation (ONGC) acquired the 
+government’s 51 per cent stake in Hindustan Petroleum Corporation Limited (HPCL) for cash.31 Some 
+experts did not agree with the government’s move to push disinvestment through public sector undertaking 
+(PSU) mergers. “If the government is looking to meet its deficit targets by forcing these firms to buy its 
+stake in other companies, in the long run, it may impact the profitability of these firms, which should be a 
+larger concern,” said MP Shorawala, a former independent director with Container Corporation of India.32 
+Soon after the announcement of the deal, credit rating agencies raised concerns by moving the companies’ 
+ratings to “watchlist” or “negative” (see Exhibit 3). ICRA Limited (ICRA) placed the long-term AAA 
+ratings of various debt programs of REC and PFC “on watch, with developing implications.” Likewise, 
+Standard & Poor’s Global Ratings placed PFC’s BBB ratings on credit watch “negative,” down from 
+“stable,” while Moody’s Investors Service (Moody’s) put PFC and REC “on review for downgrade.”33 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 4 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+  
+ 
+ 
+Page 4 
+9B20N010 
+Moody’s stated that the acquisition was credit negative for PFC and that the negative impact from lower 
+capital levels might outweigh any potential synergies.34 The capital erosion for PFC was obvious, as it had 
+to pay cash for the acquisition from a mix of internal funds and borrowings, but it was expected that REC 
+would also have to deal with capital erosion because, after the acquisition, it might have been expected to 
+pay hefty dividends to its new shareholder.35 The business model of non-banking finance companies 
+induced high levels of debt, and they had to adhere to strict capital adequacy requirements such as 
+maintaining minimum capital adequacy ratios (CARs), which represented their available capital expressed 
+as a percentage of risk-weighted credit exposures. A high CAR implied more safety, a better cushion to 
+absorb losses, and less chance of insolvency.36 The major concern of the credit rating agencies was that this 
+deal was likely to reduce the CARs of PFC. ICRA also stated that the deal would put negative pressure on 
+the Tier 1 capital adequacy ratio of PFC. It also stated, “If the acquisition is entirely debt funded, the gearing 
+levels for PFC would also increase from current levels of 6.4 times as [of] on September 30, 2018, to around 
+eight times in the near term. Thus, the need for external capital could go up for PFC, despite the good 
+internal capital generation to prudent capitalization in relation to the rating level.”37 India Ratings and 
+Research (Ind-Ra), another credit rating agency, also expressed its concern that the acquisition was likely 
+to raise the leverage of PFC, which might negatively impact its profitability measured through return on 
+assets and return on equity.38 
+REC also faced a rating downgrade in the future due to the transfer of majority ownership and control from 
+the government to a government-owned entity. ICRA reported the following: 
+The ratings for REC drew significant strength from its sovereign ownership, and with the proposed 
+acquisition by PFC, the management control and ownership would be transferred to PFC. Thus, 
+PFC’s own credit profile would have a bearing on REC’s rating, and the former’s own capitalization 
+profile is likely to be affected after the proposed acquisition.39 
+After the announcement of the deal, the company lost its coveted benchmark status and witnessed an 
+increase in its borrowing cost. In November 2018, there was a spread of 75 basis points (bps) between the 
+10-year benchmark government bond and that of REC, which increased to 83 bps on December 12, 2018 
+(after the announcement of the deal), and sharply rose to 106 bps on December 13, 2018 (after the credit 
+rating companies put its ratings up for review); the spread further widened to 138 bps by the last week of 
+December 2018.40 Because the bid rates increased to such a high level, REC cancelled the issuance of 10-
+year regular bonds. Likewise, PFC also scrapped three bond offerings after November 15, 2018.41 
+Although the two companies were in similar lines of business, they were very different from each other. 
+REC commanded better yields and a lower cost of funds as compared to PFC, and thereby enjoyed a better 
+net interest margin. The non-performing assets of REC were also lower than those of PFC (see Exhibit 1). 
+Both REC and PFC provided finance to the power sector. However, their focus was different: while REC 
+funded more transmission and distribution projects, PFC focused more on generation projects (see Exhibit 
+2). “REC is an implementing organisation. Merging of a finance company and an implementing company 
+may not be appropriate and in my view they should be kept separate,” Feedback Infra Group chairman 
+Vinayak Chatterjee said.42 The power ministry also voiced concerns about operational and administrative 
+issues that might arise due to the deal.43 
+The minority shareholders were not given an exit option through an open offer. In India, acquisitions were 
+governed by the Substantial Acquisition of Shares and Takeovers Regulations 2011 (SAST Regulations, also 
+called the “takeover code”) of the Securities and Exchange Board of India (SEBI). The takeover code 
+mandated that in the case where a company acquired more than 25 per cent in another listed company (the 
+target company), it was mandatory for the acquirer to make an open offer to the target company’s shareholders 
+to acquire a further 26 per cent stake.44 The rationale behind the open offer was to provide an exit opportunity 
+to shareholders who were not inclined to continue their investments after such a deal. However, in this case, 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 5 ---
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 5 
+9B20N010 
+PFC was not required to make an open offer after acquiring the majority stake because it was considered a 
+case of a related-party transaction. Because both companies were under the administrative control of the power 
+ministry, the Government of India and PFC became related parties for this transaction. Accordingly, 
+shareholders’ approval was obtained for entering into a related-party transaction, and the necessary authority 
+to negotiate and conclude the deal was delegated to the board of directors.45 
+WAY FORWARD 
+The FY 2019 results of both the companies were encouraging, showing a combined profit of INR127 billion 
+and total assets of INR6,426 billion (see Exhibit 6). Sharma was looking forward to the merger of PFC and 
+REC, which was to create a lending behemoth and help in exploiting the synergies as envisaged. However, 
+after a similar deal, ONGC and HPCL were not merged.46 Moreover, there was an urgent need for greater 
+clarity of the integration process so that governance and management issues after acquisition—like the 
+tussle that ensued between HPCL and ONGC—did not crop up. Even though ONGC acquired the majority 
+stake in HPCL, HPCL refused to recognize ONGC as its promoter for five quarters after the deal.47 
+Furthermore, to be able to fully exploit the expected synergies, various post-integration challenges such as 
+the alignment of strategy, business models and processes, employee retention, culture mismatch, and 
+employee motivation had to be carefully dealt with. Cultural differences between merging companies are 
+cited as some of the most common causes of the failure of merger and acquisition transactions, resulting in 
+frustrated, demotivated, and change-resistant employees.48 
+The government was the majority shareholder in both PFC and REC, and after the deal, its stake in REC 
+was acquired by PFC (see Exhibit 7). If these entities were merged, the government holding in the combined 
+entity was to fall below the 51 per cent mark required to remain a CPSE in India (see Exhibit 8).49 To 
+maintain that status, further capital infusion was required by the government, which contradicted the spirit 
+of disinvestment. Another option for the government to increase its holding to the desired level was to make 
+PFC buy back its shares.50 Alternatively, PFC could issue a golden share or shares with differential voting 
+rights (DVRs) to the government.51 A golden share provided the shareholder veto power over changes to 
+the company’s charter; golden shares were extensively used in the United Kingdom during the privatization 
+of PSUs.52 The issuance of shares with superior DVRs to the government allowed the government to 
+increase its control over the company. This, however, required changes in SEBI guidelines, which did not 
+have a provision for golden shares and allowed for the issue of DVRs with inferior voting rights only.53 
+There was also a concern that after the merger, the two companies would find fundraising from existing 
+investors difficult, as in India, portfolio investors had to adhere to exposure norms to reduce concentration 
+risk.54 For debt investments, mutual funds were allowed to invest up to 10 per cent of their total assets in a 
+single company, which could be further extended by 2 per cent with individual board approval; the limit 
+for companies belonging to the same group was 20 per cent, which could go up to 25 per cent with board 
+approval.55 So, if the merger took place, these investors would need to reduce their exposure to half,56 which 
+might not leave much room for subscribing to future issues. 
+Having acquired the majority stake in REC, Sharma needed to make a decision about the merger, 
+considering its implications. There were potential synergies in the acquisition, but what was the best way 
+to exploit those synergies? 
+Shikha Bhatia is an Assistant Professor and Sanjay Dhamija is a 
+Professor at the International Management Institute New Delhi. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 6 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 6 
+9B20N010 
+EXHIBIT 1: FINANCIALS OF PFC AND REC 
+A. Key Financial Indicators (in INR billions) 
+Particulars 
+PFC 
+REC 
+FY 19(9M) 
+FY 18 
+FY 17 
+FY 19(9M) 
+FY 18 
+FY 17 
+Total Income 
+213.84 
+267.38 
+270.19 
+191.31 
+224.40 
+237.71 
+Profit after Tax 
+48.04 
+58.55 
+21.26 
+45.08 
+46.47 
+62.46 
+Net Worth 
+409.32 
+398.61 
+364.70 
+353.67 
+354.91 
+333.26 
+Gross Loan Assets 
+2,981.28 
+2,788.15 
+2,455.25 
+2,691.70 
+2,394.49 
+2,019.29 
+B. Key Ratios 
+Particulars 
+PFC 
+REC 
+FY 19(9M) 
+FY 18 
+FY 17 
+FY 19(9M) 
+FY 18 
+FY 17 
+Capital Adequacy Ratio  
+18.95% 
+19.99% 
+19.28% 
+16.84% 
+19.39% 
+21.18% 
+– Tier 1 
+15.95% 
+16.98% 
+16.20% 
+14.62% 
+16.84% 
+18.43% 
+Return on Net Worth 
+15.34% 
+15.34% 
+5.89% 
+17.77% 
+13.51% 
+20.17% 
+Gearing (Times) 
+6.26 
+5.95 
+5.82 
+6.4 
+5.6 
+5.0 
+Gross NPAs 
+9.47% 
+9.57% 
+12.50% 
+7.57% 
+7.15% 
+2.41% 
+Net NPAs 
+4.55% 
+7.39% 
+10.55% 
+3.96% 
+5.68% 
+1.60% 
+Net NPA/Net Worth 
+33% 
+52% 
+69% 
+30.16% 
+38.35% 
+9.70% 
+Yield 
+9.83% 
+9.91% 
+10.91% 
+10.51% 
+9.89% 
+11.26% 
+Cost of Funds 
+8.04% 
+8.18% 
+8.41% 
+7.20% 
+7.31% 
+7.85% 
+Net Interest Margin 
+2.98% 
+3.22% 
+3.94% 
+3.93% 
+3.67% 
+4.73% 
+Note: NPA = non-performing assets = the loans and advances that are in default or arrears; 9M = the first 9 months of the 
+fiscal year 2019 starting from April 1, 2018 to December 31, 2019. 
+Source: Compiled from the following: Power Finance Corporation Limited, Annual Report 2017–18, accessed April 22, 2019, 
+www.pfcindia.com/DocumentRepository/ckfinder/files/Investors/Annual_Reports/PFC_Annual_ReportFY201718.pdf; Power 
+Finance Corporation Limited, Performance Highlights: Quarter Ended December 31, 2018, accessed April 28, 2019, 
+www.pfcindia.com/DocumentRepository/ckfinder/files/Investors/Investor_Presentations/PerformanceHighlightsQ3FY19FINA 
+L.pdf; REC Limited, Annual Report 2017–18, accessed April 25, 2019, www.recindia.nic.in/uploads/files/ar2017-18.pdf; REC 
+Limited, 
+Performance 
+Highlights: 
+Quarter 
+Ended 
+December 
+31, 
+2018, 
+accessed 
+May 
+3, 
+2019, 
+www.recindia.nic.in/uploads/files/REC-Investor-Pres-Q3-9M-FY18-Dt080219.pdf. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 7 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 7 
+9B20N010 
+EXHIBIT 2: LOAN ASSETS COMPOSITION 
+A. Disbursements for the Year 2017–2018 
+61% 
+7% 
+9% 
+23% 
+29% 
+11% 
+40% 
+20% 
+0% 
+10% 
+20% 
+30% 
+40% 
+50% 
+60% 
+70% 
+Generation 
+Transmission 
+Distribution 
+Others 
+PFC 
+REC 
+Source: 
+Power 
+Finance 
+Corporation 
+Limited, 
+Annual 
+Report 
+2017–18, 
+accessed 
+April 
+22, 
+www.pfcindia.com/DocumentRepository/ckfinder/files/Investors/Annual_Reports/PFC_Annual_ReportFY201718.pdf; 
+Limited, Annual Report 2017–18, accessed April 25, 2019, www.recindia.nic.in/uploads/files/ar2017-18.pdf. 
+2019, 
+REC 
+B. Loan Assets Composition as of December 31, 2018 
+71% 
+8% 
+19% 
+1% 
+41% 
+18% 
+32% 
+9% 
+0% 
+10% 
+20% 
+30% 
+40% 
+50% 
+60% 
+70% 
+80% 
+Generation 
+Transmission 
+Distribution 
+Others 
+PFC 
+REC 
+Source: Power Finance Corporation Limited, Performance Highlights: Quarter Ended December 31, 2018, accessed April 28, 
+2019, 
+www.pfcindia.com/DocumentRepository/ckfinder/files/Investors/Investor_Presentations/PerformanceHighlightsQ3FY19FINA 
+L.pdf; REC Limited, Performance Highlights: Quarter Ended December 31, 2018, accessed May 3, 2019, 
+www.recindia.nic.in/uploads/files/REC-Investor-Pres-Q3-9M-FY18-Dt080219.pdf. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 8 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 8 
+9B20N010 
+EXHIBIT 3: CREDIT RATINGS 
+Credit Ratings before Deal 
+Announcement 
+Action by Credit Rating Companies in 
+December 2018, after Deal Announcement 
+PFC 
+REC 
+PFC and REC 
+Rating by Domestic Rating Agencies 
+CRISIL 
+AAA 
+AAA 
+Would closely monitor the developments and take 
+need-based rating action 
+ICRA 
+AAA 
+AAA 
+Placed ratings on watch with developing 
+implications 
+CARE 
+AAA 
+AAA 
+Would closely monitor the developments and 
+continue to assess the impact on the credit and 
+financial profile of PFC and REC 
+India Ratings 
+and Research 
+(Ind-Ra) 
+— 
+AAA 
+Placed ratings on rating watch negative (RWN) 
+Rating by International Rating Agencies 
+Moody’s 
+Baa3 
+Baa3 
+Would review for downgrade 
+Standard & 
+Poor’s 
+BBB— 
+(Sovereign) 
+— 
+Placed ratings on credit watch negative 
+FITCH 
+BBB— 
+(Sovereign) 
+BBB— 
+N/A 
+Source: Compiled from the following: Power Finance Corporation Limited, “Intimation Pursuant to Regulation 30 of SEBI 
+(Listing Obligations and Disclosure Requirements) Regulation, 2015,” BSE India, December 14, 2018, accessed June 5, 2019, 
+www.bseindia.com/xml-data/corpfiling/CorpAttachment/2018/12/5023ca9a-e134-4176-9894-3b7726b4ffed.pdf. 
+EXHIBIT 4: BORROWING PROFILE ON MARCH 31, 2018 
+5.51% 
+0.13% 
+3.52% 
+79.08% 
+7.03% 
+4.73% 
+6.54% 
+11.51% 
+11.46% 
+55.28% 
+14.24% 
+0.97% 
+0% 
+10% 
+20% 
+30% 
+40% 
+50% 
+60% 
+70% 
+80% 
+90% 
+Tax Free Bonds
+54 EC bonds
+Other Secured
+Bonds
+Unsecured
+Bonds/
+Debentures
+Foreign
+Currency Loans
+Rupee Term
+Loans 
+PFC 
+REC 
+Source: Compiled from the following: Power Finance Corporation Limited, Annual Report 2017–18, accessed April 22, 2019, 
+www.pfcindia.com/DocumentRepository/ckfinder/files/Investors/Annual_Reports/PFC_Annual_ReportFY201718.pdf; 
+REC 
+Limited, Annual Report 2017–18, accessed April 25, 2019, www.recindia.nic.in/uploads/files/ar2017-18.pdf. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 9 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 9 
+9B20N010 
+EXHIBIT 5: STOCK PRICE MOVEMENT OF PFC AND REC 
+A. 52 Weeks’ Daily Closing Price on BSE 
+ 
+ 
+ 
+ 
+INR 
+28-Mar-2019, 
+20-Mar-2019, 
+140.00 
+160.00 
+28-Mar-2019, 
+120.00 
+100.00 
+80.00 
+60.00 
+40.00 
+20.00 
+0.00 
+05-Dec-2018, 
+105.10 
+05-Dec-201 
+92.30 
+CCEA Approval of 
+Deal 
+Govt proposes 
+REC to buy PFC 
+8, 
+149. 
+144.85 
+11 
+20-Mar-2019, 
+114.00 
+Share Purchase 
+Agreement Signed 
+Acquisition 
+Completed 
+30 
+7.55 
+PFC 
+REC 
+B. 52 Weeks’ High and Low Price on BSE (INR) 
+Company 
+PFC 
+REC 
+High 
+123.00 
+154.80 
+Low 
+68.15 
+91.20 
+Note: BSE = Bombay Stock Exchange: one of the main stock exchanges of India; CCEA = Cabinet Committee on Economic 
+Affairs. Its approval is required for performing corporate restructuring, mergers, and acquisitions by CPSEs in India. 
+Source: 
+Author’s 
+calculations 
+based 
+on 
+stock 
+price 
+data 
+downloaded 
+from 
+www.bseindia.com/markets/equity/EQReports/StockPrcHistori.aspx?flag=0; accessed April 5, 2019. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 10 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 10 
+9B20N010 
+EXHIBIT 6: FINANCIAL STATEMENTS OF PFC AND REC FOR FY 2019 
+A. Statement of Profit and Loss for the Year Ending March 2019 (in 
+INR billions) 
+Particulars 
+PFC 
+REC 
+I. Total Revenue from Operations 
+288.42 
+253.10 
+II. Other Income 
+0.09 
+0.31 
+III. Total Income (I + II) 
+288.51 
+253.41 
+Expenses 
+(i) Finance Costs 
+189.82 
+156.42 
+(ii) Other Expenses 
+0.54 
+15.99 
+IV. Total Expenses 
+190.36 
+172.41 
+V. Profit/(Loss) Before Tax (III–IV) 
+98.16 
+81.01 
+Tax Expense 
+28.63 
+23.37 
+Profit/(Loss) for the Year 
+69.53 
+57.64 
+B. Balance Sheet as of March 2019 (in INR billions) 
+Particulars 
+PFC 
+REC 
+I. Financial Assets 
+3398.96 
+2,945.90 
+II. Non-Financial Assets 
+49.60 
+31.27 
+Total Assets (I+II) 
+3448.56 
+2977.17 
+Liabilities and Equity 
+Liabilities 
+I. Financial Liabilities 
+3010.72 
+2,632.32 
+II. Non-Financial Liabilities 
+4.96 
+1.8212 
+Total Liabilities (I+II) 
+3015.68 
+2634.14 
+III. Equity 
+(a) Equity Share Capital 
+26.40 
+19.75 
+(b) Other Equity 
+406.48 
+323.28 
+Total Equity (III) 
+432.88 
+343.03 
+Total Liabilities and Equity (I+II+III) 
+3448.56 
+2977.17 
+Source: Compiled from the following: Power Finance Corporation Limited, Annual Report 2018–19, accessed July 22, 2019, 
+www.pfcindia.com/DocumentRepository/ckfinder/files/Investors/Annual_Reports/PFC%20AR%202018-19%20final.pdf ; REC 
+Limited, Annual Report 2018–19, accessed July 25, 2019, www.recindia.nic.in/uploads/files/ar2018-19.pdf. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 11 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 11 
+9B20N010 
+EXHIBIT 7: SHAREHOLDING PATTERN BEFORE THE DEAL 
+Shareholders 
+PFC 
+REC 
+Number of Shares 
+% 
+Number of Shares 
+% 
+Government of India 
+1,623,231,514 
+61.48% 
+1,039,495,247 
+52.63% 
+Foreign Institutional Investors and Foreign Portfolio 
+Investors 
+374,445,192 
+14.18% 
+464,616,466 
+23.53% 
+Mutual Funds 
+290,216,725 
+10.99% 
+196,312,980 
+9.94% 
+Indian Financial Institutions, Insurance Companies, and 
+Banks 
+186,417,256 
+7.06% 
+75,666,617 
+3.83% 
+Resident Individuals 
+128,188,660 
+4.86% 
+151,701,006 
+7.68% 
+Bodies Corporate 
+22,256,961 
+0.84% 
+28,634,762 
+1.45% 
+Others 
+15,325,100 
+0.58% 
+18,490,922 
+0.94% 
+Total 
+2,640,081,408 
+100.00% 
+1,974,918,000 
+100.00% 
+Source: Ace Equity Database (Ace Equity Database is maintained by Accord Fintech Pvt. Limited and provides historical 
+financial and share price data from more than 15 years for more than 38,000 companies in India); accessed March 25, 2019. 
+EXHIBIT 8: OWNERSHIP STRUCTURE 
+A. 
+Government Ownership before the Deal 
+B. 
+Government Ownership after the Deal 
+Source: Created by authors based on Shreya Jai and Arup Roychoudhury, “Govt's Drive to Meet Disinvestment Target Could 
+Push PFC, REC into Trouble,” Business Standard, February 17, 2019, accessed May 25, 2019, www.business-
+standard.com/article/economy-policy/govt-s-drive-to-meet-disinvestment-target-could-push-pfc-rec-into-trouble-
+119021700602_1.html. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 12 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                                                          
+Page 12 
+9B20N010 
+ENDNOTES 
+1 This case has been written on the basis of published sources only. Consequently, the interpretation and perspectives 
+presented in this case are not necessarily those of Power Finance Corporation Limited or any of its employees.
+2 PTI, “PFC Completes REC Acquisition, Hopeful of Merger in 2019–20,” The Economic Times, March 28, 2019, accessed 
+April 
+21, 
+2019, 
+www.economictimes.indiatimes.com/industry/banking/finance/pfc-completes-rec-acquisition-hopeful-of-
+merger-in-2019-20/articleshow/68617026.cms. 
+3 Advait Rao Palepu, “Half Of Power Finance Corporation’s Loans To Private Sector Projects Turned Bad,” BloombergQuint, 
+May 29, 2019, accessed June 18, 2019, www.bloombergquint.com/business/half-of-power-finance-corporations-loans-to-
+private-sector-projects-turned-bad. 
+4 Power Finance Corporation Limited, Profile, accessed April 19, 2019, www.pfcindia.com/Home/VS/4. 
+5 Central Public Sector Enterprises (CPSEs) are companies in which the direct holding of the central government or of other 
+CPSEs is 51 per cent or more. Under the Navratna status, the government delegates enhanced powers to CPSEs having a 
+comparative advantage and the potential to become a global player; Department of Public Enterprises, Department of Public 
+Enterprises, accessed April 28, 2019, www.dpe.gov.in. 
+6 Power Finance Corporation Limited, op. cit. 
+7 
+Power 
+Finance 
+Corporation 
+Limited, 
+Business 
+Standard, 
+accessed 
+April 
+22, 
+2019, 
+www.business-
+standard.com/company/power-fin-corpn-12068/information/company-history.
+8 Power Finance Corporation Limited, op. cit. 
+9 Ibid. 
+10
+Power 
+Finance 
+Corporation 
+Limited, 
+Annual 
+Report 
+2017–18, 
+accessed 
+April 
+22, 
+2019, 
+www.pfcindia.com/DocumentRepository/ckfinder/files/Investors/Annual_Reports/PFC_Annual_ReportFY201718.pdf. 
+11 In India, accounts are prepared on an FY basis that represents the 12-month period starting on April 1 and ending on March 
+31 of the following year. As such, FY 2018 represents the 12-month period from April 1, 2017 to March 31, 2018. It may also 
+be written as FY 2017–18. 
+12 INR= Indian rupee; 1 INR= US $0.01 on February 14, 2020; All currency amounts are in INRunless otherwise specified. 
+13 Department of Public Enterprises, Public Enterprises Survey 2017–18, Government of India, accessed April 25, 2019, 
+www.dpe.gov.in/sites/default/files/Survey_English_Vol_1.pdf. 
+14 Power Finance Corporation Limited, Performance Highlights: Quarter Ended December 31, 2018, accessed April 28, 2019, 
+www.pfcindia.com/DocumentRepository/ckfinder/files/Investors/Investor_Presentations/PerformanceHighlightsQ3FY19FINAL.pdf. 
+15 Preeti Motiani, “Planning to Invest LTCG in Sec 54EC Bonds to Save Tax? Do it Before 31 March,” The Economic Times, 
+March 22, 2018, accessed April 30, 2019, www.economictimes.indiatimes.com/wealth/tax/planning-to-invest-ltcg-in-sec-54ec-
+bonds-to-save-tax-do-it-before-31-march/articleshow/63393203.cms?from=mdr. 
+16 Department of Public Enterprises, op. cit. 
+17 REC Limited, Company Profile, accessed April 20, 2019, www.recindia.nic.in/corporate-profile. 
+18 REC Limited, Annual Report 2017–18, accessed April 25, 2019, www.recindia.nic.in/uploads/files/ar2017-18.pdf. 
+19 REC Limited, Performance Highlights: Quarter Ended December 31, 2018, 
+accessed May 
+3, 2019, 
+www.recindia.nic.in/uploads/files/REC-Investor-Pres-Q3-9M-FY18-Dt080219.pdf. 
+20 Sanjana Raina and Anshika Kayastha, “NABARD Bonds Seen as New Benchmark Post REC Deal,” Cogencis, January 11, 2019, 
+accessed May 28, 2019, www.cogencis.com/newssection/focus-nabard-wins-as-mkt-seeks-new-benchmark-bond-post-rec-pfc-deal/. 
+21 Motiani, op. cit. 
+22 Sarita Singh, “Government Proposes PFC Buy REC in Rs 14,000 Crore Deal,” The Economic Times, December 5, 2018, 
+accessed April 20, 2019, www.economictimes.indiatimes.com/industry/energy/power/government-proposes-pfc-buy-rec-in-
+rs-14ooo-crore-deal/articleshow/66947034.cms.
+23 “Centre’s Disinvestment Boost: PFC to Buy REC,” M&A Critique, January 2019, accessed April 25, 2019, 
+https://mnacritique.mergersindia.com/centres-disinvestment-boost-pfc-to-buy-rec/. 
+24 PTI, op. cit. 
+25 Express News Service, “PFC, REC Merger to Help Resolve Stressed Assets,” The New Indian Express, February 21, 2019, accessed 
+May 28, 2019, www.newindianexpress.com/business/2019/feb/21/pfc-rec-merger-to-help-resolve-stressed-assets-1941727.html.
+26 PTI, op. cit. 
+27 Power Finance Corporation Limited, “Notice of Extraordinary General Meeting,” BSE India, February 21, 2019, accessed 
+May 25, 2019, www.bseindia.com/xml-data/corpfiling/AttachHis/a6b7d211-2eab-40f4-b625-1d0c854c6daa.pdf. 
+28 Twesh Mishra, “REC Prefers Merger with Power Finance Corp Over Just Stake Buy,” Business Line, November 23, 2018, 
+accessed May 26, 2019, www.thehindubusinessline.com/companies/rec-prefers-merger-with-power-finance-corp-over-just-
+stake-buy/article25579655.ece.
+29 PTI, op. cit. 
+30 “India to Sell REC Stake to Another State Lender, Power Finance Corp,” Reuters, December 6, 2018, accessed May 31, 2019, 
+in.reuters.com/article/rec-m-a-power-finance/india-to-sell-rec-stake-to-another-state-lender-power-finance-corp-idINKBN1O51YS.
+31 Dheeraj Tiwari, “Govt May Step Up Disinvestment Drive with Power PSUs’ Mergers,” The Economic Times, October 31, 
+2018, 
+accessed 
+on 
+June 
+8, 
+2019, 
+www.economictimes.indiatimes.com/news/economy/policy/govt-may-step-up-
+disinvestment-drive-with-power-psus-mergers/articleshow/66438530.cms?from=mdr. 
+32 Ibid. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.
+
+
+--- PAGE 13 ---
+ 
+ 
+ 
+                                                                                                                                                                                           
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 13 
+9B20N010 
+33 Power Finance Corporation Limited, “Intimation Pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure 
+Requirements) Regulation, 2015,” BSE India, December 14, 2018, accessed June 5, 2019, www.bseindia.com/xml-
+data/corpfiling/CorpAttachment/2018/12/5023ca9a-e134-4176-9894-3b7726b4ffed.pdf. 
+34 Moody’s Investor Service, “Moody's Reviews Power Finance Corporation and REC Limited for Downgrade,” Moody’s, 
+December 13, 2018, accessed May 12, 2019, www.moodys.com/research/Moodys-reviews-Power-Finance-Corporation-and-
+REC-Limited-for-downgrade--PR_392835.
+35 Raina and Kayastha, op. cit. 
+36 Adam Hayes, “Capital Adequacy Ratio – CAR,” Investopedia, May 19, 2019, accessed on May 25, 2019, 
+www.investopedia.com/terms/c/capitaladequacyratio.asp.
+37 ICRA 
+Ratings, 
+“Rationale 
+Report,” 
+ICRA, 
+December 
+12, 
+2018, 
+accessed 
+May 
+12, 
+2019, 
+www.icra.in/Rationale/ShowRationaleReport/?Id=75736.
+38 Businesstoday.in, “Three Reasons Why REC-PFC Merger Faces Ratings Downgrade Risk,” Business Today, December 
+13, 2018, accessed May 18, 2019, www.businesstoday.in/markets/company-stock/three-reasons-why-rec-pfc-merger-faces-
+ratings-downgrade-risk/story/300383.html.
+39 
+ICRA 
+Ratings, 
+“Rationale 
+Report”, 
+ICRA, 
+December 
+12, 
+2018, 
+accessed 
+on 
+May 
+12, 
+2019, 
+www.icra.in/Rationale/ShowRationaleReport/?Id=75737.
+40 Raina and Kayastha, op. cit. 
+41 Ibid. 
+42 Sarita C. Singh, “Power Ministry Fears Merger Likely to Hurt PFC, REC,” The Economic Times, November 19, 2018, 
+accessed June 1, 2019, economictimes.indiatimes.com/industry/energy/power/power-ministry-fears-merger-likely-to-hurt-pfc-
+rec/articleshow/66684260.cms?from=mdr. 
+43 Ibid. 
+44 “Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, (Last 
+Amended on December 31, 2018),” Securities and Exchange Board of India, accessed June 10, 2019, 
+www.sebi.gov.in/legal/regulations/apr-2019/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-
+takeovers-regulations-2011-last-amended-on-december-31-2018-_40714.html. 
+45 Power Finance Corporation Limited, op. cit. 
+46 Mahua Venkatesh, “Modi Govt Puts Oil PSU Mergers on Hold, ‘No Room for Experiments’ Now,” The Print, June 28, 2019, accessed 
+June 30, 2019, www.theprint.in/economy/modi-govt-puts-oil-psu-mergers-on-hold-no-room-for-experiments-now/255376/. 
+47 PTI, “HPCL Refuses to Recognise ONGC as Its Promoter, to Face Real Test in Selection of Directors,” Business Today, 
+April 21, 2019, accessed June 12, 2019, www.businesstoday.in/current/corporate/hpcl-ongc-hindustan-petroleum-oil-india-
+public-shareholder-hpcl-promoter/story/339025.html. 
+48 “Success Factors in Post-Merger Integration - PWCs M&A Integration Survey Report 2017,” PWC India, accessed June 5, 
+2019, www.pwc.de/de/deals/success-factors-in-post-merger-integration.pdf. 
+49 Shreya Jai and Arup Roychoudhury, “Govt's Drive to Meet Disinvestment Target Could Push PFC, REC into Trouble,” 
+Business Standard, February 17, 2019, accessed May 25, 2019, www.business-standard.com/article/economy-policy/govt-s-
+drive-to-meet-disinvestment-target-could-push-pfc-rec-into-trouble-119021700602_1.html.
+50 Jai and Roychoudhury, op. cit. 
+51 Dheeraj Tiwari, “Govt May Opt for Golden Share in PFC to Retain Control,” The Economic Times, April 24, 2019, accessed 
+May 10, 2019, www.economictimes.indiatimes.com/markets/stocks/news/govt-may-opt-for-golden-share-in-pfc-to-retain-
+control/articleshow/69017560.cms?utm_source=contentofinterest&utm_medium=text&utm_campaign=cppst.
+52 Rajeev Dhir, “Golden Share Definition,” Investopedia, updated May 29, 2019, accessed June 14, 2019, 
+www.investopedia.com/terms/g/goldenshare.asp. 
+53 Ibid. 
+54 Saikat Das, “REC Bond Yields Higher than HDFC’s,” The Economic Times, June 24, 2019, accessed June 30, 2019, 
+www.economictimes.indiatimes.com/markets/bonds/rec-bond-yields-higher-than-
+hdfcs/articleshow/69920679.cms?from=mdr. 
+55 Sunita Abraham, “Investment Limits Sebi Prescribes for Mutual Funds,” LiveMint, February 26, 2019, accessed June 12, 
+2019, www.livemint.com/mutual-fund/mf-news/investment-limits-sebi-prescribes-for-mutual-funds-1551113370676.html. 
+56 Das, op. cit. 
+This document is authorized for use only in Prof. Rajesh Madhavan's M&A 2026-27 at Great Lakes Institute of Management - Gurgaon from Sep 2026 to Mar 2027.

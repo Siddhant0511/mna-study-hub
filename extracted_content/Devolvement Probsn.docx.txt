@@ -1,0 +1,31 @@
+DEVOLVEMENT
+
+ABC makes an issue of 10000 shares of 10 each par aggregating to 100,000. The issue has been underwritten fully by two underwriters X and Y to the extent of  50000 each. The issue has been closed and the following is the information available on the subscriptions.
+
+Valid subscriptions received			76500
+
+Received through underwriter X		27500
+
+Received through underwriter Y 		34800
+
+Direct subscriptions received			14200
+
+Examine the underwriters devolvement.
+
+Solution
+
+Total shares on offer						100000
+
+Valid subs received						76500
+
+Under-subscription						23500
+
+X			Y
+
+Total underwriting obligation					50000			50000
+
+Less: Valid subscriptions received				27500			34800
+
+Less: Direct subscriptions allocated				7100			7100
+
+Devolvement							15400			8100
